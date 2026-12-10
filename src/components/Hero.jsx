@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import { FiArrowDownRight, FiGithub, FiLinkedin, FiMail, FiPlay } from "react-icons/fi";
+import { FiArrowDownRight, FiDownload, FiGithub, FiLinkedin, FiMail, FiPlay } from "react-icons/fi";
 import { SiUnity } from "react-icons/si";
 
 import useSiteContent from "../hooks/useSiteContent";
 import usePublishedProjects from "../hooks/usePublishedProjects";
 import ParticleField from "./ParticleField";
 
-const ROLES = [
+const DEFAULT_ROLES = [
   "gameplay systems",
   "multiplayer games",
   "AR & VR worlds",
@@ -56,12 +56,8 @@ function useTypewriter(words) {
 }
 
 function PlayerCard({ profile }) {
-  const rows = [
-    ["Class", "Unity Engineer"],
-    ["Guild", "Brain Game Studio"],
-    ["Base", "Lahore, PK"],
-    ["Mode", "Remote / On-site"],
-  ];
+  const rows = (profile.playerCard || []).slice(0, 4).map((row) => [row.label, row.value]);
+  const shortName = profile.name.split(" ").slice(-2).join(" ");
 
   return (
     <motion.div
@@ -96,8 +92,8 @@ function PlayerCard({ profile }) {
 
             <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between">
               <div>
-                <p className="font-display text-lg font-bold uppercase leading-tight text-white">Imran Qasim</p>
-                <p className="font-display text-xs uppercase tracking-[0.2em] text-brand-300">Senior Unity Dev</p>
+                <p className="font-display text-lg font-bold uppercase leading-tight text-white">{shortName}</p>
+                <p className="font-display text-xs uppercase tracking-[0.2em] text-brand-300">{profile.role}</p>
               </div>
               <div className="cut-corners-sm grid h-12 w-12 place-items-center bg-brand-400 text-2xl text-ink-950">
                 <SiUnity />
@@ -105,14 +101,14 @@ function PlayerCard({ profile }) {
             </div>
           </div>
 
-          <dl className="mt-3 grid grid-cols-2 gap-2">
+          {rows.length > 0 && <dl className="mt-3 grid grid-cols-2 gap-2">
             {rows.map(([label, value]) => (
               <div key={label} className="border border-white/[0.07] bg-white/[0.03] px-3 py-2">
                 <dt className="font-display text-[10px] uppercase tracking-[0.22em] text-slate-500">{label}</dt>
                 <dd className="mt-0.5 truncate text-sm font-medium text-slate-200">{value}</dd>
               </div>
             ))}
-          </dl>
+          </dl>}
         </div>
       </div>
     </motion.div>
@@ -122,18 +118,18 @@ function PlayerCard({ profile }) {
 function Hero() {
   const { profile } = useSiteContent();
   const { projects } = usePublishedProjects();
-  const typed = useTypewriter(ROLES);
+  const roles = profile.heroRoles?.length ? profile.heroRoles : DEFAULT_ROLES;
+  const typed = useTypewriter(roles);
 
   const playStoreCount = projects.filter((project) => project.playStore).length;
-  const startYear = 2021;
-  const years = new Date().getFullYear() - startYear;
+  const years = new Date().getFullYear() - (profile.careerStartYear || 2021);
 
   const stats = [
     { value: `${projects.length}+`, label: "Games & apps" },
     { value: `${years}+`, label: "Years in Unity" },
     { value: `${playStoreCount}`, label: "On Google Play" },
-    { value: "4", label: "Game studios" },
-  ];
+    profile.studios ? { value: `${profile.studios}`, label: "Game studios" } : null,
+  ].filter(Boolean);
 
   return (
     <section id="home" className="relative flex min-h-screen items-center overflow-hidden pb-20 pt-32">
@@ -168,7 +164,7 @@ function Hero() {
           <motion.p
             variants={item}
             className="mt-5 flex min-h-[2rem] items-center font-display text-lg text-slate-300 sm:text-xl"
-            aria-label={`I build ${ROLES.join(", ")}`}
+            aria-label={`I build ${roles.join(", ")}`}
           >
             <span className="mr-2 text-accent-400">&gt;</span>
             I build&nbsp;<span className="text-white">{typed}</span>
@@ -196,6 +192,18 @@ function Hero() {
               Hire me
             </a>
 
+            {profile.resumeUrl && (
+              <a
+                href={profile.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="cut-corners focus-ring inline-flex items-center gap-3 border border-white/15 bg-white/[0.04] px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.18em] text-white transition hover:border-gold-400 hover:text-gold-300"
+              >
+                <FiDownload />
+                Resume
+              </a>
+            )}
+
             <div className="flex items-center gap-2">
               {profile.github && (
                 <a
@@ -222,7 +230,7 @@ function Hero() {
             </div>
           </motion.div>
 
-          <motion.dl variants={item} className="mt-12 grid max-w-2xl grid-cols-2 gap-px overflow-hidden border border-white/10 bg-white/10 sm:grid-cols-4">
+          <motion.dl variants={item} className="mt-12 grid max-w-2xl grid-cols-2 gap-px overflow-hidden border border-white/10 bg-white/10 sm:grid-flow-col sm:auto-cols-fr sm:grid-cols-none">
             {stats.map((stat) => (
               <div key={stat.label} className="bg-ink-900/90 px-4 py-4">
                 <dd className="font-display text-3xl font-bold text-white">{stat.value}</dd>

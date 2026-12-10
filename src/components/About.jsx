@@ -19,7 +19,6 @@ const TONES = [
   { text: "text-sky-300", border: "hover:border-sky-400/60", key: "bg-sky-400", glow: "group-hover:shadow-[0_0_40px_rgba(56,189,248,0.15)]" },
 ];
 
-const TRAITS = ["Clean architecture", "Reusable systems", "Mobile performance", "Gameplay feel", "Shipping on time"];
 
 function About() {
   const { profile, focusAreas } = useSiteContent();
@@ -46,7 +45,7 @@ function About() {
               <p className="mt-5 text-base leading-8 text-slate-300 sm:text-lg">{profile.about}</p>
 
               <div className="mt-8 flex flex-wrap gap-2">
-                {TRAITS.map((trait) => (
+                {(profile.traits || []).map((trait) => (
                   <span
                     key={trait}
                     className="cut-corners-sm border border-white/10 bg-white/[0.04] px-3.5 py-1.5 font-display text-xs font-semibold uppercase tracking-[0.14em] text-slate-300"

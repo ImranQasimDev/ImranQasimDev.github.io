@@ -271,9 +271,17 @@ export const defaultSiteContent = {
       fallbackProfile.location,
     ),
 
-    resumeUrl: normalizeWebUrl(
+    resumeUrl: cleanText(
       fallbackProfile.resumeUrl,
     ),
+
+    heroRoles: cleanStringArray(fallbackProfile.heroRoles),
+    traits: cleanStringArray(fallbackProfile.traits),
+    playerCard: Array.isArray(fallbackProfile.playerCard)
+      ? fallbackProfile.playerCard.filter((row) => row && row.label && row.value)
+      : [],
+    careerStartYear: Number(fallbackProfile.careerStartYear) || 2021,
+    studios: Number(fallbackProfile.studios) || 0,
 
     availableForWork: Boolean(
       fallbackProfile.availableForWork,

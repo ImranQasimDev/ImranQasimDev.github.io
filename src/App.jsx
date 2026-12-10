@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { Suspense, lazy, useEffect } from "react";
 import { Route, Routes, useParams } from "react-router-dom";
 
 import About from "./components/About";
@@ -11,6 +11,8 @@ import PortfolioSeo from "./components/PortfolioSeo";
 import Projects from "./components/Projects";
 import PublicSiteLayout from "./components/PublicSiteLayout";
 import Skills from "./components/Skills";
+
+const AdminApp = lazy(() => import("./admin/AdminApp"));
 
 /* Sections that can be opened directly, e.g. /#contact or /#/projects */
 const SECTIONS = ["home", "games", "about", "projects", "skills", "experience", "contact"];
@@ -70,6 +72,14 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<PortfolioWebsite />} />
+      <Route
+        path="/admin"
+        element={
+          <Suspense fallback={<div className="min-h-screen bg-ink-950" />}>
+            <AdminApp />
+          </Suspense>
+        }
+      />
       <Route path="/:section" element={<SectionRoute />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
