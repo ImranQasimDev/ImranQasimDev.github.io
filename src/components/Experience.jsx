@@ -1,126 +1,87 @@
 import { motion } from "framer-motion";
-
-import {
-  FiBriefcase,
-  FiCheck,
-} from "react-icons/fi";
+import { FiAward, FiCheckSquare, FiFlag } from "react-icons/fi";
 
 import useSiteContent from "../hooks/useSiteContent";
-
 import SectionTitle from "./SectionTitle";
 
 function Experience() {
-  const { experience } =
-    useSiteContent();
+  const { experience } = useSiteContent();
+  const isEducationEntry = (entry) => !entry.highlights?.length && /BS|Degree|University/i.test(`${entry.role} ${entry.company}`);
+  const jobCount = experience.filter((entry) => !isEducationEntry(entry)).length;
 
   return (
-    <section
-      id="experience"
-      className="border-y border-white/5 bg-white/[0.015] py-24"
-    >
+    <section id="experience" className="relative py-28">
       <div className="container-shell">
         <SectionTitle
-          eyebrow="Experience"
-          title="A timeline of development work and technical responsibilities."
-          description="My professional experience, development work, and technical responsibilities."
+          level="04"
+          eyebrow="Quest log"
+          title="Studios I have levelled up with."
+          description="Every role, the main quest and the objectives I completed along the way."
         />
 
-        <div className="relative space-y-7 before:absolute before:bottom-5 before:left-5 before:top-5 before:w-px before:bg-gradient-to-b before:from-brand-400 before:via-accent-500 before:to-transparent sm:before:left-6">
-          {experience.map(
-            (
-              experienceItem,
-              index,
-            ) => (
+        <div className="relative space-y-6 before:absolute before:bottom-6 before:left-[19px] before:top-6 before:w-[2px] before:bg-gradient-to-b before:from-brand-400 before:via-accent-400 before:to-transparent sm:before:left-[23px]">
+          {experience.map((entry, index) => {
+            const isEducation = isEducationEntry(entry);
+            const isActive = index === 0;
+            const Icon = isEducation ? FiAward : FiFlag;
+
+            return (
               <motion.article
-                key={`${experienceItem.role}-${index}`}
-                initial={{
-                  opacity: 0,
-                  x: -24,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  x: 0,
-                }}
-                viewport={{
-                  once: true,
-                  amount: 0.2,
-                }}
-                transition={{
-                  duration: 0.6,
-                  delay: index * 0.1,
-                  ease: "easeOut",
-                }}
+                key={`${entry.role}-${index}`}
+                initial={{ opacity: 0, x: -24 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, delay: index * 0.06, ease: "easeOut" }}
                 className="relative pl-14 sm:pl-16"
               >
-                <div className="absolute left-0 top-7 grid h-10 w-10 place-items-center rounded-full border border-brand-400/35 bg-ink-950 text-brand-300 sm:h-12 sm:w-12">
-                  <FiBriefcase />
+                <div
+                  className={`cut-corners-sm absolute left-0 top-6 grid h-10 w-10 place-items-center text-lg sm:h-12 sm:w-12 ${
+                    isActive ? "bg-brand-400 text-ink-950 shadow-[0_0_30px_rgba(184,255,60,0.45)]" : "border border-white/15 bg-ink-900 text-brand-300"
+                  }`}
+                >
+                  <Icon />
                 </div>
 
-                <div className="glass-panel rounded-3xl p-6 sm:p-8">
-                  <div className="flex flex-col gap-4 border-b border-white/10 pb-5 sm:flex-row sm:items-start sm:justify-between">
+                <div className={`glass-panel cut-corners-lg p-6 sm:p-8 ${isActive ? "border-brand-400/30" : ""}`}>
+                  <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                     <div>
-                      <h3 className="font-display text-2xl font-semibold text-white">
-                        {
-                          experienceItem.role
-                        }
-                      </h3>
-
-                      <p className="mt-2 font-medium text-accent-300">
-                        {
-                          experienceItem.company
-                        }
+                      <p className="font-display text-[11px] font-semibold uppercase tracking-[0.26em] text-slate-500">
+                        {isEducation ? "Training arc" : `Quest ${String(jobCount - index).padStart(2, "0")}`}
                       </p>
+                      <h3 className="mt-2 font-display text-2xl font-bold uppercase tracking-wide text-white">{entry.role}</h3>
+                      <p className="mt-1 font-medium text-accent-300">{entry.company}</p>
                     </div>
 
-                    {experienceItem.period && (
-                      <span className="w-fit rounded-full border border-brand-400/25 bg-brand-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-brand-300">
-                        {
-                          experienceItem.period
-                        }
+                    <div className="flex shrink-0 flex-col items-start gap-2 sm:items-end">
+                      {entry.period && (
+                        <span className="font-display text-sm font-semibold uppercase tracking-[0.14em] text-slate-300">{entry.period}</span>
+                      )}
+                      <span
+                        className={`cut-corners-sm px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.2em] ${
+                          isActive ? "bg-brand-400 text-ink-950" : "bg-white/[0.06] text-slate-400"
+                        }`}
+                      >
+                        {isActive ? "● Latest quest" : isEducation ? "Unlocked" : "Completed"}
                       </span>
-                    )}
+                    </div>
                   </div>
 
-                  {experienceItem.description && (
-                    <p className="mt-5 leading-7 text-slate-400">
-                      {
-                        experienceItem.description
-                      }
-                    </p>
+                  {entry.description && <p className="mt-5 leading-7 text-slate-400">{entry.description}</p>}
+
+                  {entry.highlights?.length > 0 && (
+                    <ul className="mt-6 grid gap-3 border-t border-white/[0.07] pt-5 md:grid-cols-2">
+                      {entry.highlights.map((highlight) => (
+                        <li key={highlight} className="flex gap-3 text-sm leading-6 text-slate-300">
+                          <FiCheckSquare className="mt-1 shrink-0 text-brand-300" />
+                          <span>{highlight}</span>
+                        </li>
+                      ))}
+                    </ul>
                   )}
-
-                  {Array.isArray(
-                    experienceItem.highlights,
-                  ) &&
-                    experienceItem
-                      .highlights.length >
-                      0 && (
-                      <ul className="mt-6 grid gap-3 md:grid-cols-2">
-                        {experienceItem.highlights.map(
-                          (
-                            highlight,
-                            highlightIndex,
-                          ) => (
-                            <li
-                              key={`${highlight}-${highlightIndex}`}
-                              className="flex gap-3 text-sm leading-6 text-slate-300"
-                            >
-                              <FiCheck className="mt-1 shrink-0 text-brand-300" />
-
-                              <span>
-                                {
-                                  highlight
-                                }
-                              </span>
-                            </li>
-                          ),
-                        )}
-                      </ul>
-                    )}
                 </div>
               </motion.article>
-            ),
-          )}
+            );
+          })}
         </div>
       </div>
     </section>

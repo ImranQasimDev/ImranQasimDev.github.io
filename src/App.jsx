@@ -3,6 +3,7 @@ import { Route, Routes } from "react-router-dom";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Experience from "./components/Experience";
+import GameMarquee from "./components/GameMarquee";
 import Hero from "./components/Hero";
 import NotFound from "./components/NotFound";
 import PortfolioSeo from "./components/PortfolioSeo";
@@ -15,9 +16,10 @@ function PortfolioWebsite() {
     <PublicSiteLayout>
       <PortfolioSeo />
       <Hero />
+      <GameMarquee />
       <About />
-      <Skills />
       <Projects />
+      <Skills />
       <Experience />
       <Contact />
     </PublicSiteLayout>

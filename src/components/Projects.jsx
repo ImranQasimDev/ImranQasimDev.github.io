@@ -18,6 +18,7 @@ import { createPortal } from "react-dom";
 
 import usePublishedProjects from "../hooks/usePublishedProjects";
 
+import { OPEN_PROJECT_EVENT } from "./GameMarquee";
 import ProjectCard from "./ProjectCard";
 import ProjectModal from "./ProjectModal";
 import SectionTitle from "./SectionTitle";
@@ -161,6 +162,15 @@ function Projects() {
     filteredProjects.slice(0, visibleCount);
 
   useEffect(() => {
+    const handleOpen = (event) => {
+      const match = projects.find((project) => project.id === event.detail);
+      if (match) setSelectedProject(match);
+    };
+    window.addEventListener(OPEN_PROJECT_EVENT, handleOpen);
+    return () => window.removeEventListener(OPEN_PROJECT_EVENT, handleOpen);
+  }, [projects]);
+
+  useEffect(() => {
     if (!selectedProject) {
       return undefined;
     }
@@ -195,13 +205,14 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="border-y border-white/5 bg-white/[0.015] py-24"
+      className="relative border-y border-white/[0.06] bg-ink-900/50 py-28"
     >
       <div className="container-shell">
         <SectionTitle
-          eyebrow="Portfolio"
-          title="60+ games and apps across mobile, AR, VR and WebGL."
-          description="Select a project to see screenshots, gameplay videos, features, technologies and its Google Play link."
+          level="02"
+          eyebrow="Level select"
+          title={`${projects.length} games & apps. Pick one to play.`}
+          description="Mobile, AR, VR and WebGL titles I have built. Open any card for screenshots, gameplay videos, features and its store link."
         />
 
         {loading && (
@@ -247,7 +258,7 @@ function Projects() {
           !error &&
           projects.length > 0 && (
             <>
-              <div className="mb-8 flex flex-wrap gap-2">
+              <div className="mb-10 flex flex-wrap gap-2">
                 {categories.map(
                   (category) => {
                     const isActive =
@@ -264,13 +275,18 @@ function Projects() {
                           );
                           setVisibleCount(PAGE_SIZE);
                         }}
-                        className={`focus-ring rounded-full px-4 py-2 text-sm font-semibold transition ${
+                        className={`cut-corners-sm focus-ring px-4 py-2.5 font-display text-xs font-bold uppercase tracking-[0.16em] transition ${
                           isActive
-                            ? "bg-brand-400 text-ink-950"
-                            : "border border-white/10 bg-white/5 text-slate-300 hover:border-brand-400/30 hover:text-brand-300"
+                            ? "bg-brand-400 text-ink-950 shadow-[0_0_24px_rgba(184,255,60,0.35)]"
+                            : "border border-white/10 bg-white/[0.04] text-slate-400 hover:border-brand-400/40 hover:text-brand-300"
                         }`}
                       >
                         {category}
+                        <span className={`ml-2 ${isActive ? "text-ink-950/60" : "text-slate-600"}`}>
+                          {category === "All"
+                            ? projects.length
+                            : projects.filter((project) => getProjectGroups(project).includes(category)).length}
+                        </span>
                       </button>
                     );
                   },
@@ -304,18 +320,27 @@ function Projects() {
                 </AnimatePresence>
               </motion.div>
 
-              <div className="mt-10 flex flex-col items-center gap-3 text-sm text-slate-400">
-                <p>
-                  Showing {visibleProjects.length} of {filteredProjects.length} projects
-                </p>
+              <div className="mt-12 flex flex-col items-center gap-4 text-sm text-slate-400">
+                <div className="w-full max-w-xs">
+                  <div className="mb-2 flex justify-between font-display text-[11px] uppercase tracking-[0.22em] text-slate-500">
+                    <span>Explored</span>
+                    <span>{visibleProjects.length} / {filteredProjects.length}</span>
+                  </div>
+                  <div className="h-1.5 bg-white/[0.06]">
+                    <div
+                      className="h-full bg-gradient-to-r from-brand-400 to-gold-400 transition-all duration-500"
+                      style={{ width: `${(visibleProjects.length / Math.max(filteredProjects.length, 1)) * 100}%` }}
+                    />
+                  </div>
+                </div>
 
                 {visibleProjects.length < filteredProjects.length && (
                   <button
                     type="button"
                     onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
-                    className="focus-ring rounded-xl border border-brand-400/35 bg-brand-400/10 px-6 py-3 font-semibold text-brand-300 transition hover:border-brand-300 hover:bg-brand-400/15"
+                    className="cut-corners focus-ring border border-brand-400/50 bg-brand-400/10 px-7 py-3.5 font-display text-xs font-bold uppercase tracking-[0.2em] text-brand-300 transition hover:bg-brand-400 hover:text-ink-950"
                   >
-                    Show more projects
+                    Load next level +{Math.min(PAGE_SIZE, filteredProjects.length - visibleProjects.length)}
                   </button>
                 )}
               </div>

@@ -83,12 +83,12 @@ function ProjectVisual({
       )}
 
       <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-center gap-2">
-        <span className="rounded-full border border-white/15 bg-ink-950/70 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-300 backdrop-blur">
+        <span className="cut-corners-sm border border-white/15 bg-ink-950/70 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-300 backdrop-blur">
           {project.category}
         </span>
 
         {project.featured && (
-          <span className="rounded-full border border-accent-400/25 bg-accent-500/20 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent-300 backdrop-blur">
+          <span className="cut-corners-sm border border-accent-400/25 bg-accent-500/20 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent-300 backdrop-blur">
             Featured
           </span>
         )}

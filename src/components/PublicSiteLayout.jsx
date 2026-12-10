@@ -1,5 +1,6 @@
 import BackgroundEffects from "./BackgroundEffects";
 import Footer from "./Footer";
+import KonamiCode from "./KonamiCode";
 import Navbar from "./Navbar";
 import ScrollToTop from "./ScrollToTop";
 import SiteContentProvider from "../context/SiteContentProvider";
@@ -13,6 +14,7 @@ function PublicSiteLayout({ children }) {
         <main className="relative z-10">{children}</main>
         <Footer />
         <ScrollToTop />
+        <KonamiCode />
       </div>
     </SiteContentProvider>
   );

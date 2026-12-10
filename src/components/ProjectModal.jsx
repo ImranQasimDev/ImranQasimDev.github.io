@@ -23,7 +23,7 @@ function ProjectVideo({ video, projectTitle }) {
   const [playing, setPlaying] = useState(false);
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]">
+    <div className="overflow-hidden cut-corners border border-white/10 bg-white/[0.03]">
       <div className="relative aspect-video bg-ink-900">
         {playing ? (
           <iframe
@@ -200,7 +200,7 @@ function ProjectModal({
           role="dialog"
           aria-modal="true"
           aria-labelledby="project-modal-title"
-          className="glass-panel max-h-[92vh] w-full max-w-5xl overflow-y-auto rounded-3xl"
+          className="glass-panel max-h-[92vh] w-full max-w-5xl overflow-y-auto cut-corners-lg"
         >
           <div className="relative overflow-hidden border-b border-white/10">
             <ProjectVisual
@@ -212,7 +212,7 @@ function ProjectModal({
               type="button"
               onClick={onClose}
               aria-label="Close project details"
-              className="focus-ring absolute right-4 top-4 grid h-11 w-11 place-items-center rounded-xl border border-white/15 bg-ink-950/80 text-xl text-white backdrop-blur transition hover:border-brand-400/40 hover:text-brand-300"
+              className="focus-ring absolute right-4 top-4 grid h-11 w-11 place-items-center cut-corners-sm border border-white/15 bg-ink-950/80 text-xl text-white backdrop-blur transition hover:border-brand-400/40 hover:text-brand-300"
             >
               <FiX />
             </button>
@@ -224,7 +224,7 @@ function ProjectModal({
                 onClick={() => {
                   setLightboxIndex(0);
                 }}
-                className="focus-ring absolute bottom-4 right-4 inline-flex items-center gap-2 rounded-xl border border-white/15 bg-ink-950/80 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur transition hover:border-brand-400/40 hover:text-brand-300"
+                className="focus-ring absolute bottom-4 right-4 inline-flex items-center gap-2 cut-corners-sm border border-white/15 bg-ink-950/80 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur transition hover:border-brand-400/40 hover:text-brand-300"
               >
                 <FiMaximize2 />
 
@@ -240,7 +240,7 @@ function ProjectModal({
                   <img
                     src={project.appIcon}
                     alt=""
-                    className="h-16 w-16 shrink-0 rounded-2xl border border-white/10 object-cover"
+                    className="h-16 w-16 shrink-0 cut-corners border border-white/10 object-cover"
                   />
                 )}
 
@@ -251,7 +251,7 @@ function ProjectModal({
 
                 <h3
                   id="project-modal-title"
-                  className="mt-2 font-display text-3xl font-bold text-white sm:text-4xl"
+                  className="mt-2 font-display text-3xl font-bold uppercase tracking-wide text-white sm:text-4xl"
                 >
                   {project.title}
                 </h3>
@@ -259,7 +259,7 @@ function ProjectModal({
               </div>
 
               {project.role && (
-                <div className="flex max-w-sm items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.035] px-4 py-3">
+                <div className="flex max-w-sm items-start gap-3 cut-corners border border-white/10 bg-white/[0.035] px-4 py-3">
                   <FiBriefcase className="mt-1 shrink-0 text-brand-300" />
 
                   <div>
@@ -361,7 +361,7 @@ function ProjectModal({
                     ) => (
                       <span
                         key={`${technology}-${index}`}
-                        className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-slate-300"
+                        className="cut-corners-sm border border-white/10 bg-white/5 px-3 py-1.5 text-sm text-slate-300"
                       >
                         {technology}
                       </span>
@@ -424,7 +424,7 @@ function ProjectModal({
                             screenshot.url,
                           )
                         }
-                        className="focus-ring group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] text-left"
+                        className="focus-ring group relative overflow-hidden cut-corners border border-white/10 bg-white/[0.03] text-left"
                       >
                         <div className="aspect-video overflow-hidden bg-ink-900">
                           <img
@@ -438,7 +438,7 @@ function ProjectModal({
                         </div>
 
                         <div className="absolute inset-0 grid place-items-center bg-ink-950/0 transition group-hover:bg-ink-950/45">
-                          <span className="grid h-12 w-12 scale-90 place-items-center rounded-2xl border border-white/15 bg-ink-950/80 text-xl text-white opacity-0 backdrop-blur transition group-hover:scale-100 group-hover:opacity-100">
+                          <span className="grid h-12 w-12 scale-90 place-items-center cut-corners border border-white/15 bg-ink-950/80 text-xl text-white opacity-0 backdrop-blur transition group-hover:scale-100 group-hover:opacity-100">
                             <FiMaximize2 />
                           </span>
                         </div>
@@ -456,7 +456,7 @@ function ProjectModal({
                     href={project.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="focus-ring inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-semibold text-white transition hover:border-brand-400/35 hover:text-brand-300"
+                    className="focus-ring inline-flex items-center gap-2 cut-corners-sm border border-white/15 bg-white/5 px-4 py-2.5 font-semibold text-white transition hover:border-brand-400/35 hover:text-brand-300"
                   >
                     <FiGithub />
 
@@ -469,7 +469,7 @@ function ProjectModal({
                     href={project.live}
                     target="_blank"
                     rel="noreferrer"
-                    className="focus-ring inline-flex items-center gap-2 rounded-xl bg-brand-400 px-4 py-2.5 font-semibold text-ink-950"
+                    className="focus-ring inline-flex items-center gap-2 cut-corners-sm bg-brand-400 px-4 py-2.5 font-semibold text-ink-950"
                   >
                     <FiExternalLink />
 
@@ -484,7 +484,7 @@ function ProjectModal({
                     }
                     target="_blank"
                     rel="noreferrer"
-                    className="focus-ring inline-flex items-center gap-2 rounded-xl border border-emerald-400/25 bg-emerald-400/[0.08] px-4 py-2.5 font-semibold text-emerald-300"
+                    className="focus-ring inline-flex items-center gap-2 cut-corners-sm border border-emerald-400/25 bg-emerald-400/[0.08] px-4 py-2.5 font-semibold text-emerald-300"
                   >
                     <FiSmartphone />
 
@@ -497,7 +497,7 @@ function ProjectModal({
                     href={project.video}
                     target="_blank"
                     rel="noreferrer"
-                    className="focus-ring inline-flex items-center gap-2 rounded-xl border border-accent-400/30 bg-accent-500/10 px-4 py-2.5 font-semibold text-accent-300"
+                    className="focus-ring inline-flex items-center gap-2 cut-corners-sm border border-accent-400/30 bg-accent-500/10 px-4 py-2.5 font-semibold text-accent-300"
                   >
                     <FiPlay />
 

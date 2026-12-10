@@ -64,7 +64,7 @@ function ScrollToTop() {
             scale: 0.85,
           }}
           onClick={scrollToTop}
-          className="focus-ring fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center rounded-2xl border border-brand-400/30 bg-ink-900/90 text-brand-300 shadow-xl backdrop-blur transition hover:-translate-y-1 hover:border-brand-300"
+          className="focus-ring fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center cut-corners-sm border border-brand-400/30 bg-ink-900/90 text-brand-300 shadow-xl backdrop-blur transition hover:-translate-y-1 hover:border-brand-300"
           aria-label="Scroll to top"
         >
           <FiArrowUp />

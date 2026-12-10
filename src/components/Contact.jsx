@@ -1,191 +1,102 @@
 import { motion } from "framer-motion";
-
 import { useState } from "react";
-
-import {
-  FiCheck,
-  FiCopy,
-  FiGithub,
-  FiLinkedin,
-  FiMail,
-  FiMapPin,
-} from "react-icons/fi";
-
-// import { profile } from "../data/portfolioData";
+import { FiArrowUpRight, FiCheck, FiCopy, FiGithub, FiLinkedin, FiMail, FiMapPin } from "react-icons/fi";
 
 import useSiteContent from "../hooks/useSiteContent";
 
-import SectionTitle from "./SectionTitle";
-
 function Contact() {
-
-      const { profile } =
-  useSiteContent();
-
-  const [copied, setCopied] =
-    useState(false);
-
-  const hasRealEmail =
-    profile.email !==
-    "your-email@example.com";
+  const { profile } = useSiteContent();
+  const [copied, setCopied] = useState(false);
 
   const copyEmail = async () => {
-    if (!hasRealEmail) {
-      return;
-    }
-
     try {
-      await navigator.clipboard.writeText(
-        profile.email,
-      );
-
+      await navigator.clipboard.writeText(profile.email);
       setCopied(true);
-
-      window.setTimeout(() => {
-        setCopied(false);
-      }, 1800);
+      window.setTimeout(() => setCopied(false), 1800);
     } catch {
-      window.location.href =
-        `mailto:${profile.email}`;
+      window.location.href = `mailto:${profile.email}`;
     }
   };
 
+  const links = [
+    profile.github && { href: profile.github, label: "GitHub", sub: "ImranQasimDev", Icon: FiGithub },
+    profile.linkedin && { href: profile.linkedin, label: "LinkedIn", sub: "Muhammad Imran Qasim", Icon: FiLinkedin },
+  ].filter(Boolean);
+
   return (
-    <section
-      id="contact"
-      className="py-24"
-    >
+    <section id="contact" className="relative py-28">
       <div className="container-shell">
-        <SectionTitle
-          eyebrow="Contact"
-          title="Let us discuss a Unity role, game project, or gameplay system."
-          description="For Unity development opportunities, project discussions, use the contact options below."
-        />
-
         <motion.div
-          initial={{
-            opacity: 0,
-            y: 28,
-          }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-          }}
-          viewport={{
-            once: true,
-            amount: 0.25,
-          }}
-          transition={{
-            duration: 0.6,
-          }}
-          className="glass-panel overflow-hidden rounded-3xl"
+          initial={{ opacity: 0, y: 28 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.6 }}
+          className="hud-frame"
         >
-          <div className="grid lg:grid-cols-[1.2fr_0.8fr]">
-            <div className="p-7 sm:p-10">
-              <h3 className="font-display text-2xl font-semibold text-white">
-                Start a conversation
-              </h3>
+          <div className="cut-corners-lg relative overflow-hidden border border-white/10 bg-ink-850">
+            <div className="grid-background absolute inset-0 opacity-70" />
+            <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-accent-500/20 blur-3xl" />
+            <div className="absolute -bottom-28 -left-20 h-80 w-80 rounded-full bg-brand-400/15 blur-3xl" />
 
-              <p className="mt-4 max-w-2xl text-base leading-8 text-slate-300">
-                For job opportunities,
-                freelance projects, or Unity
-                development discussions,
-                contact me by email or through
-                one of my professional
-                profiles.
-              </p>
-
-              {!hasRealEmail && (
-                <div className="mt-6 rounded-2xl border border-amber-400/20 bg-amber-400/[0.06] p-4 text-sm leading-6 text-amber-200">
-                  Replace
-                  your-email@example.com
-                  inside portfolioData.js with
-                  your real email address.
+            <div className="relative grid gap-10 p-7 sm:p-12 lg:grid-cols-[1.3fr_0.7fr] lg:p-14">
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="cut-corners-sm bg-accent-400 px-2.5 py-1 font-display text-xs font-bold tracking-[0.18em] text-ink-950">
+                    LVL 05
+                  </span>
+                  <p className="font-display text-sm font-semibold uppercase tracking-[0.28em] text-accent-300">Co-op mode</p>
                 </div>
-              )}
 
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href={
-                    hasRealEmail
-                      ? `mailto:${profile.email}`
-                      : "#contact"
-                  }
-                  onClick={(event) => {
-                    if (!hasRealEmail) {
-                      event.preventDefault();
-                    }
-                  }}
-                  className={`focus-ring inline-flex items-center gap-2 rounded-xl px-5 py-3 font-semibold ${
-                    hasRealEmail
-                      ? "bg-gradient-to-r from-brand-400 to-accent-500 text-ink-950"
-                      : "cursor-not-allowed bg-slate-700 text-slate-400"
-                  }`}
-                >
-                  <FiMail />
+                <h2 className="mt-6 font-display text-4xl font-bold uppercase leading-[0.95] tracking-tight text-white sm:text-6xl">
+                  Ready, <span className="gradient-text">player two?</span>
+                </h2>
 
-                  Send Email
-                </a>
+                <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+                  Hiring for a Unity role, need a gameplay system built, or have a game that needs a developer to ship it?
+                  Send me a message and let's build it together.
+                </p>
 
-                <button
-                  type="button"
-                  disabled={!hasRealEmail}
-                  onClick={copyEmail}
-                  className="focus-ring inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-semibold text-white transition enabled:hover:border-brand-400/35 disabled:cursor-not-allowed disabled:opacity-40"
-                >
-                  {copied ? (
-                    <FiCheck />
-                  ) : (
-                    <FiCopy />
-                  )}
+                <div className="mt-9 flex flex-wrap gap-4">
+                  <a
+                    href={`mailto:${profile.email}`}
+                    className="cut-corners focus-ring group inline-flex items-center gap-3 bg-brand-400 px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.18em] text-ink-950 shadow-[0_0_40px_rgba(184,255,60,0.3)] transition hover:bg-white"
+                  >
+                    <FiMail /> Send email
+                    <FiArrowUpRight className="transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  </a>
+                  <button
+                    type="button"
+                    onClick={copyEmail}
+                    className="cut-corners focus-ring inline-flex items-center gap-3 border border-white/15 bg-white/[0.04] px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.18em] text-white transition hover:border-brand-400/60 hover:text-brand-300"
+                  >
+                    {copied ? <FiCheck /> : <FiCopy />}
+                    {copied ? "Copied!" : "Copy email"}
+                  </button>
+                </div>
 
-                  {copied
-                    ? "Copied"
-                    : "Copy Email"}
-                </button>
+                <p className="mt-5 break-all font-display text-sm tracking-wide text-slate-500">{profile.email}</p>
               </div>
 
-              <p className="mt-5 break-all text-sm text-slate-500">
-                {profile.email}
-              </p>
-            </div>
-
-            <div className="border-t border-white/10 bg-white/[0.025] p-7 sm:p-10 lg:border-l lg:border-t-0">
-              <h3 className="font-display text-xl font-semibold text-white">
-                Professional Profiles
-              </h3>
-
-              <div className="mt-5 space-y-3">
-                {profile.github && (
-                <a
-                    href={profile.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="focus-ring flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-slate-300 transition hover:border-brand-400/30 hover:text-brand-300"
-                  >
-                    <FiGithub className="text-xl" />
-  
-                    GitHub
-                  </a>
-                )}
-
-                {profile.linkedin ? (
+              <div className="flex flex-col justify-end gap-3">
+                {links.map(({ href, label, sub, Icon }) => (
                   <a
-                    href={profile.linkedin}
+                    key={label}
+                    href={href}
                     target="_blank"
                     rel="noreferrer"
-                    className="focus-ring flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-slate-300 transition hover:border-brand-400/30 hover:text-brand-300"
+                    className="cut-corners focus-ring group flex items-center gap-4 border border-white/10 bg-ink-950/60 px-5 py-4 transition hover:border-brand-400/50"
                   >
-                    <FiLinkedin className="text-xl" />
-
-                    LinkedIn
+                    <Icon className="text-2xl text-brand-300" />
+                    <span className="flex-1">
+                      <span className="block font-display text-sm font-bold uppercase tracking-[0.16em] text-white">{label}</span>
+                      <span className="block text-xs text-slate-500">{sub}</span>
+                    </span>
+                    <FiArrowUpRight className="text-slate-500 transition group-hover:text-brand-300" />
                   </a>
-                ) : null}
-
-                <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.025] px-4 py-3 text-slate-400">
-                  <FiMapPin className="text-xl text-brand-300" />
-
-                  {profile.location}
+                ))}
+                <div className="cut-corners flex items-center gap-4 border border-white/10 bg-ink-950/40 px-5 py-4">
+                  <FiMapPin className="text-2xl text-accent-300" />
+                  <span className="text-sm text-slate-400">{profile.location}</span>
                 </div>
               </div>
             </div>
