@@ -29,3 +29,12 @@ npm run dev
 3. Every push to `main` rebuilds and publishes the site at `https://<your-username>.github.io/`.
 
 If you use a different repo name, set `base: "/<repo-name>/"` in `vite.config.js`.
+
+## Admin panel
+
+Open `https://imranqasimdev.github.io/#/admin` and sign in with a GitHub fine-grained token
+(Repository access: only this repository; Permissions: Contents read and write, Actions read-only).
+Edits to projects, images, videos, profile, skills and experience are saved as one commit to `main`,
+and the deploy workflow publishes them in about a minute.
+
+Content is stored in `src/content/site.json` and `src/content/projects.json`; uploaded images go to `public/projects/<slug>/`.
