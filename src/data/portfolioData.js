@@ -31,6 +31,8 @@ export const profile = {
 
   email: "imranqasim134@gmail.com",
 
+  phone: "+92 307 5171638",
+
   location: "Lahore, Pakistan • Open to remote",
 
   // Put a real CV at public/resume.pdf and set this to "/resume.pdf" to show the button.

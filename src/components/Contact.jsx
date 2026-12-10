@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { FiArrowUpRight, FiCheck, FiCopy, FiGithub, FiLinkedin, FiMail, FiMapPin } from "react-icons/fi";
+import { FiArrowUpRight, FiCheck, FiCopy, FiGithub, FiLinkedin, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
+import { FaWhatsapp } from "react-icons/fa";
 
 import useSiteContent from "../hooks/useSiteContent";
 
@@ -18,7 +19,11 @@ function Contact() {
     }
   };
 
+  const phoneDigits = (profile.phone || "").replace(/[^\d+]/g, "");
+
   const links = [
+    profile.phone && { href: `tel:${phoneDigits}`, label: "Call", sub: profile.phone, Icon: FiPhone, external: false },
+    profile.phone && { href: `https://wa.me/${phoneDigits.replace("+", "")}`, label: "WhatsApp", sub: profile.phone, Icon: FaWhatsapp },
     profile.github && { href: profile.github, label: "GitHub", sub: "ImranQasimDev", Icon: FiGithub },
     profile.linkedin && { href: profile.linkedin, label: "LinkedIn", sub: "Muhammad Imran Qasim", Icon: FiLinkedin },
   ].filter(Boolean);
@@ -74,16 +79,19 @@ function Contact() {
                   </button>
                 </div>
 
-                <p className="mt-5 break-all font-display text-sm tracking-wide text-slate-500">{profile.email}</p>
+                <p className="mt-5 break-all font-display text-sm tracking-wide text-slate-500">
+                  {profile.email}
+                  {profile.phone && <span className="ml-3 whitespace-nowrap">· {profile.phone}</span>}
+                </p>
               </div>
 
               <div className="flex flex-col justify-end gap-3">
-                {links.map(({ href, label, sub, Icon }) => (
+                {links.map(({ href, label, sub, Icon, external = true }) => (
                   <a
                     key={label}
                     href={href}
-                    target="_blank"
-                    rel="noreferrer"
+                    target={external ? "_blank" : undefined}
+                    rel={external ? "noreferrer" : undefined}
                     className="cut-corners focus-ring group flex items-center gap-4 border border-white/10 bg-ink-950/60 px-5 py-4 transition hover:border-brand-400/50"
                   >
                     <Icon className="text-2xl text-brand-300" />

@@ -263,6 +263,10 @@ export const defaultSiteContent = {
       fallbackProfile.email,
     ),
 
+    phone: cleanText(
+      fallbackProfile.phone,
+    ),
+
     location: cleanText(
       fallbackProfile.location,
     ),
