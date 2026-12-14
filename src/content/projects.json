@@ -1849,9 +1849,8 @@
     "slug": "wings-of-fury",
     "category": "Action",
     "featured": false,
-    "coverImage": "projects/wings-of-fury/01.webp",
+    "coverImage": "projects/wings-of-fury/02.webp",
     "screenshots": [
-      "projects/wings-of-fury/02.webp",
       "projects/wings-of-fury/03.webp"
     ],
     "appIcon": null,
