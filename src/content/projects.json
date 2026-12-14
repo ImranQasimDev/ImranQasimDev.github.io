@@ -12,8 +12,8 @@
       "projects/ao-gold-ar/video-5.webp"
     ],
     "appIcon": null,
-    "summary": "Location-based AR game for the A.O. Gold app: a live 3D map, GPS positioning, AR gold models, an AR dart game and leaderboards backed by an admin panel.",
-    "description": "Location-based AR game for the A.O. Gold app: a live 3D map, GPS positioning, AR gold models, an AR dart game and leaderboards backed by an admin panel.",
+    "summary": "Location-based AR game for the O.Gold app: a live 3D map, GPS positioning, AR gold models, an AR dart game and leaderboards backed by an admin panel.",
+    "description": "Location-based AR game for the O. Gold app: a live 3D map, GPS positioning, AR gold models, an AR dart game and leaderboards backed by an admin panel.",
     "features": [
       "Real-time 3D map with GPS positioning",
       "AR gold model placement",
