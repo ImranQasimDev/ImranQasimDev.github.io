@@ -212,7 +212,7 @@ function Projects() {
           level="02"
           eyebrow="Level select"
           title={`${projects.length} games & apps. Pick one to play.`}
-          description="Mobile, AR, VR and WebGL titles I have built. Open any card for screenshots, gameplay videos, features and its store link."
+          description="Mobile, AR, VR and WebGL titles I have built. Open any card for its features, tools and store link."
         />
 
         {loading && (

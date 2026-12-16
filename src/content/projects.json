@@ -1,96 +1,12 @@
 [
   {
-    "title": "Gaming Cafe Internet Simulator",
-    "slug": "gaming-cafe-simulator",
-    "category": "Simulation",
-    "featured": true,
-    "coverImage": "projects/gaming-cafe-simulator/01.webp",
-    "screenshots": [
-      "projects/gaming-cafe-simulator/02.webp",
-      "projects/gaming-cafe-simulator/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
-    "description": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
-    "features": [
-      "Cafe management",
-      "Upgrade and customise",
-      "Customer service",
-      "Daily tasks and rewards"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Blender"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Portfolio demo",
-        "embed": "https://drive.google.com/file/d/1mt763SFkdDyHMurYcMYTsabWg_vlSIU6/preview",
-        "thumbnail": "projects/gaming-cafe-simulator/video-1.webp"
-      },
-      {
-        "title": "Updated demo",
-        "embed": "https://drive.google.com/file/d/18DCX5x3xo4Ya44k9Ulj39qISfE0332eU/preview",
-        "thumbnail": "projects/gaming-cafe-simulator/video-2.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Mashallah Game",
-    "slug": "mashallah-game",
-    "category": "Educational",
-    "featured": true,
-    "coverImage": "projects/mashallah-game/01.webp",
-    "screenshots": [
-      "projects/mashallah-game/02.webp",
-      "projects/mashallah-game/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
-    "description": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
-    "features": [
-      "Islamic learning content",
-      "Fun mini games",
-      "Good manners activities",
-      "Rewards and progression"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Photoshop"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Demo",
-        "embed": "https://drive.google.com/file/d/1bNqJeJLCJ2H8HlmUtqm0eAp_Wkl77sQK/preview",
-        "thumbnail": "projects/mashallah-game/video-1.webp"
-      },
-      {
-        "title": "Demo 2",
-        "embed": "https://drive.google.com/file/d/1glm_Lv8jaJ_jSrYdOq5MozAxMdjnL67p/preview",
-        "thumbnail": "projects/mashallah-game/video-2.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
     "title": "Garden Jelly Merge Game",
     "slug": "garden-jelly-merge",
     "category": "Puzzle",
     "featured": false,
-    "coverImage": "projects/garden-jelly-merge/01.webp",
-    "screenshots": [
-      "projects/garden-jelly-merge/02.webp",
-      "projects/garden-jelly-merge/03.webp",
-      "projects/garden-jelly-merge/04.webp"
-    ],
-    "appIcon": "projects/garden-jelly-merge/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Drop, match and merge colourful jelly pieces to clear the board, with boosters and increasingly tricky puzzles.",
     "description": "Jelly Merge Game",
     "features": [
@@ -103,23 +19,7 @@
       "C#"
     ],
     "playStore": "https://play.google.com/store/apps/details?id=com.garden.jelly.merge.game",
-    "videos": [
-      {
-        "title": "Booster demo 1",
-        "embed": "https://drive.google.com/file/d/1zx06uo1kkiBZEfWvJIOl7L3zkedjQjD8/preview",
-        "thumbnail": "projects/garden-jelly-merge/video-1.webp"
-      },
-      {
-        "title": "Booster demo 3",
-        "embed": "https://drive.google.com/file/d/1gspbkqcL7FqiJeQm1YO5UtnvICx-__Nm/preview",
-        "thumbnail": "projects/garden-jelly-merge/video-2.webp"
-      },
-      {
-        "title": "Booster demo 5",
-        "embed": "https://drive.google.com/file/d/1yVEcC7N9Xb3l3a6c8Z_P9j3O7grWma4E/preview",
-        "thumbnail": "projects/garden-jelly-merge/video-3.webp"
-      }
-    ],
+    "videos": [],
     "needsDetail": false,
     "published": true
   },
@@ -128,17 +28,9 @@
     "slug": "boomerang-hero",
     "category": "Action",
     "featured": false,
-    "coverImage": "projects/boomerang-hero/01.webp",
-    "screenshots": [
-      "projects/boomerang-hero/02.webp",
-      "projects/boomerang-hero/03.webp",
-      "projects/boomerang-hero/04.webp",
-      "projects/boomerang-hero/05.webp",
-      "projects/boomerang-hero/06.webp",
-      "projects/boomerang-hero/07.webp",
-      "projects/boomerang-hero/08.webp"
-    ],
-    "appIcon": "projects/boomerang-hero/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Aim, throw and catch: a timing-based boomerang action game across many target levels.",
     "description": "Got a boomerang? Then you know what to do.",
     "features": [
@@ -151,18 +43,7 @@
       "C#"
     ],
     "playStore": "https://play.google.com/store/apps/details?id=com.boomerang.hero.hit.master",
-    "videos": [
-      {
-        "title": "Gameplay",
-        "embed": "https://drive.google.com/file/d/1F4j848vYLDD-vOYRX_Ews0uLPj3O1NCK/preview",
-        "thumbnail": "projects/boomerang-hero/video-1.webp"
-      },
-      {
-        "title": "Level 10",
-        "embed": "https://drive.google.com/file/d/1kGOpCmgEpTp3JQwf39_oT16Wt81iqVo3/preview",
-        "thumbnail": "projects/boomerang-hero/video-2.webp"
-      }
-    ],
+    "videos": [],
     "needsDetail": false,
     "published": true
   },
@@ -171,13 +52,9 @@
     "slug": "color-puzzle-connect",
     "category": "Puzzle",
     "featured": false,
-    "coverImage": "projects/color-puzzle-connect/01.webp",
-    "screenshots": [
-      "projects/color-puzzle-connect/02.webp",
-      "projects/color-puzzle-connect/03.webp",
-      "projects/color-puzzle-connect/04.webp"
-    ],
-    "appIcon": "projects/color-puzzle-connect/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Connect matching colours and fill every board in a relaxing 3D logic puzzle that grows harder each level.",
     "description": "Welcome to J Connect, a beautifully crafted puzzle game where every connection creates a satisfying flow of color. If you enjoy relaxing games, mind games, brain puzzle challenges, and calming experiences like Flow Free, I Love Hue, Two Dots, or Color Match, you'll instantly feel at home.",
     "features": [
@@ -199,19 +76,9 @@
     "slug": "baby-care-tycoon",
     "category": "Idle Tycoon",
     "featured": false,
-    "coverImage": "projects/baby-care-tycoon/01.webp",
-    "screenshots": [
-      "projects/baby-care-tycoon/02.webp",
-      "projects/baby-care-tycoon/03.webp",
-      "projects/baby-care-tycoon/04.webp",
-      "projects/baby-care-tycoon/05.webp",
-      "projects/baby-care-tycoon/06.webp",
-      "projects/baby-care-tycoon/07.webp",
-      "projects/baby-care-tycoon/08.webp",
-      "projects/baby-care-tycoon/09.webp",
-      "projects/baby-care-tycoon/10.webp"
-    ],
-    "appIcon": "projects/baby-care-tycoon/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Idle daycare simulator: build a nursery, care for babies, hire staff and grow a baby care empire.",
     "description": "Welcome to Baby Care Business Tycoon, a fun idle daycare simulator where you build, manage, and expand your own baby care empire. Start with a small nursery, welcome families, and take care of adorable babies as your business grows.",
     "features": [
@@ -226,13 +93,7 @@
       "C#"
     ],
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.baby.care.business.tycoon",
-    "videos": [
-      {
-        "title": "Helper NPC demo",
-        "embed": "https://drive.google.com/file/d/1QBDNgItjl2uI5lRbAiEDRXZC4RQj5Kji/preview",
-        "thumbnail": "projects/baby-care-tycoon/video-1.webp"
-      }
-    ],
+    "videos": [],
     "needsDetail": false,
     "published": true
   },
@@ -241,13 +102,9 @@
     "slug": "idle-candy-store",
     "category": "Idle Tycoon",
     "featured": false,
-    "coverImage": "projects/idle-candy-store/01.webp",
-    "screenshots": [
-      "projects/idle-candy-store/02.webp",
-      "projects/idle-candy-store/03.webp",
-      "projects/idle-candy-store/04.webp"
-    ],
-    "appIcon": "projects/idle-candy-store/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Idle candy tycoon: make cotton candy and lollipops, serve customers and upgrade machines to grow the shop.",
     "description": "Welcome to Idle Store: Sell the Candy, a fun and relaxing idle candy tycoon game! Build and manage your own candy store, make delicious cotton candy and colourful lollipops, and serve happy customers to earn coins. Upgrade your candy machines, boost production, unlock new areas, and grow your small candy shop into a successful candy business. Enjoy satisfying candy-making, store management, and idle factory gameplay as you expand your sweet empire and become the ultimate candy tycoon!",
     "features": [
@@ -269,17 +126,9 @@
     "slug": "crazy-dino-park",
     "category": "Simulation",
     "featured": false,
-    "coverImage": "projects/crazy-dino-park/01.webp",
-    "screenshots": [
-      "projects/crazy-dino-park/02.webp",
-      "projects/crazy-dino-park/03.webp",
-      "projects/crazy-dino-park/04.webp",
-      "projects/crazy-dino-park/05.webp",
-      "projects/crazy-dino-park/06.webp",
-      "projects/crazy-dino-park/07.webp",
-      "projects/crazy-dino-park/08.webp"
-    ],
-    "appIcon": "projects/crazy-dino-park/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Run a safe dinosaur park: feed the dinos, fix cages, stop leaks, sell tickets and serve customers.",
     "description": "Welcome to the dino park game, where your job is to manage the park by giving food, water, and all necessary stuff to the dinosaurs to make a very safe dino park for customers. Serve tickets and food to customers to make them happy and to grow your dino park business.  Clean and clear tables before customers are seated at the table. If water leakage happens, then stop it right away by picking up the tool from the storeroom. Pick up a hammer and fix the cage if it has any flaws. Sell tickets to customers as much as you can to new customers. Switch roles anytime you want; become the caretaker of dinos or the ticket manager. Remove garbage from the park to keep it clean. Run the park, make progress, and earn as much money in the game as you can.",
     "features": [
@@ -302,17 +151,9 @@
     "slug": "vegetable-rack-sort",
     "category": "Puzzle",
     "featured": false,
-    "coverImage": "projects/vegetable-rack-sort/01.webp",
-    "screenshots": [
-      "projects/vegetable-rack-sort/02.webp",
-      "projects/vegetable-rack-sort/03.webp",
-      "projects/vegetable-rack-sort/04.webp",
-      "projects/vegetable-rack-sort/05.webp",
-      "projects/vegetable-rack-sort/06.webp",
-      "projects/vegetable-rack-sort/07.webp",
-      "projects/vegetable-rack-sort/08.webp"
-    ],
-    "appIcon": "projects/vegetable-rack-sort/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Sort colourful vegetables from the floor into racks and keep every shelf in the shop neat.",
     "description": "Sort colorful veggies from the floor into the racks. Organize your shop, complete sorting tasks, and keep every shelf neat!",
     "features": [
@@ -333,17 +174,9 @@
     "slug": "toy-shop-manager",
     "category": "Simulation",
     "featured": false,
-    "coverImage": "projects/toy-shop-manager/01.webp",
-    "screenshots": [
-      "projects/toy-shop-manager/02.webp",
-      "projects/toy-shop-manager/03.webp",
-      "projects/toy-shop-manager/04.webp",
-      "projects/toy-shop-manager/05.webp",
-      "projects/toy-shop-manager/06.webp",
-      "projects/toy-shop-manager/07.webp",
-      "projects/toy-shop-manager/08.webp"
-    ],
-    "appIcon": "projects/toy-shop-manager/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Toy store simulator: stock shelves, help customers, fix toys and unlock new parts of the shop.",
     "description": "Welcome to your new toy store! In this shop simulator, you start small and build a place where every visit feels like a little adventure. Whether you imagine a big bad toy store, a 95 toy store, or simply my toy store, your goal is the same: keep the shelves full, help customers, fix toys, earn money, and grow.",
     "features": [
@@ -358,33 +191,7 @@
       "C#"
     ],
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.my.toy.shop.manager.fun.game",
-    "videos": [
-      {
-        "title": "Gameplay",
-        "embed": "https://drive.google.com/file/d/1_XJAEHPj0G2RO97CDLX3YfopYrCKHyI2/preview",
-        "thumbnail": "projects/toy-shop-manager/video-1.webp"
-      },
-      {
-        "title": "Helper NPC",
-        "embed": "https://drive.google.com/file/d/196M3LsQH07CKqviTN4dkUzrAjLlTBkDI/preview",
-        "thumbnail": "projects/toy-shop-manager/video-2.webp"
-      },
-      {
-        "title": "Toy repair",
-        "embed": "https://drive.google.com/file/d/1M7ZFvbagOYgtErQUlh2BYKp-NDQpYTKF/preview",
-        "thumbnail": "projects/toy-shop-manager/video-3.webp"
-      },
-      {
-        "title": "Pick and drop demo",
-        "embed": "https://drive.google.com/file/d/13JfF-bnE3-2u2D2H4eM53QXNFqSiqm3A/preview",
-        "thumbnail": "projects/toy-shop-manager/video-4.webp"
-      },
-      {
-        "title": "Android build",
-        "embed": "https://drive.google.com/file/d/1PBUMth89PIjWOjUsOXSHsA8Th9ncPvva/preview",
-        "thumbnail": "projects/toy-shop-manager/video-5.webp"
-      }
-    ],
+    "videos": [],
     "needsDetail": false,
     "published": true
   },
@@ -393,17 +200,9 @@
     "slug": "mountain-snow-adventure",
     "category": "Sports",
     "featured": false,
-    "coverImage": "projects/mountain-snow-adventure/01.webp",
-    "screenshots": [
-      "projects/mountain-snow-adventure/02.webp",
-      "projects/mountain-snow-adventure/03.webp",
-      "projects/mountain-snow-adventure/04.webp",
-      "projects/mountain-snow-adventure/05.webp",
-      "projects/mountain-snow-adventure/06.webp",
-      "projects/mountain-snow-adventure/07.webp",
-      "projects/mountain-snow-adventure/08.webp"
-    ],
-    "appIcon": "projects/mountain-snow-adventure/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Winter sports in 3D: skiing, snowboarding, wingsuit flying and hang gliding across snowy mountains.",
     "description": "Experience the thrill of an exciting winter sports game packed with skiing, snowboarding, wingsuit flying, and hang gliding. Race down snowy mountain slopes, master challenging ski and snowboard tracks, or take to the sky in thrilling wingsuit and hang glider adventures. Enjoy fast-paced ski racing, snowboarding, extreme sports, snow racing, and flying challenges across beautiful winter environments. Master every sport, complete exciting levels, and become the ultimate winter sports champion!",
     "features": [
@@ -425,13 +224,9 @@
     "slug": "woman-simulator-family-life",
     "category": "Simulation",
     "featured": false,
-    "coverImage": "projects/woman-simulator-family-life/01.webp",
-    "screenshots": [
-      "projects/woman-simulator-family-life/02.webp",
-      "projects/woman-simulator-family-life/03.webp",
-      "projects/woman-simulator-family-life/04.webp"
-    ],
-    "appIcon": "projects/woman-simulator-family-life/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Relaxing home simulator: clean, cook, wash and iron through daily family-life routines.",
     "description": "Welcome to Woman Simulator: Family Life, a relaxing wife simulator where you manage daily household chores and enjoy virtual family life. Experience fun housewife simulator gameplay as you clean your home, wash dishes, do laundry, iron clothes, and prepare breakfast.",
     "features": [
@@ -453,13 +248,9 @@
     "slug": "draw-tattoo-salon",
     "category": "Simulation",
     "featured": false,
-    "coverImage": "projects/draw-tattoo-salon/01.webp",
-    "screenshots": [
-      "projects/draw-tattoo-salon/02.webp",
-      "projects/draw-tattoo-salon/03.webp",
-      "projects/draw-tattoo-salon/04.webp"
-    ],
-    "appIcon": "projects/draw-tattoo-salon/icon.webp",
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
     "summary": "Run a tattoo salon: take client requests, draw their designs with precision and grow your studio.",
     "description": "Run your own tattoo salon and create amazing tattoos for customers! Welcome clients with different tattoo requests, carefully draw their designs, and complete each tattoo with precision. Keep your customers happy, improve your skills, and become the best tattoo artist in town. Enjoy relaxing and satisfying tattoo-drawing gameplay as you build your dream tattoo studio!",
     "features": [
@@ -473,665 +264,7 @@
       "C#"
     ],
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.draw.tattoo.saloon",
-    "videos": [
-      {
-        "title": "Gameplay",
-        "embed": "https://drive.google.com/file/d/1TW72KjKUmXsiTYEniTpZK3K8pHOb3yvn/preview",
-        "thumbnail": "projects/draw-tattoo-salon/video-1.webp"
-      },
-      {
-        "title": "Drawing demo",
-        "embed": "https://drive.google.com/file/d/1wVUkqaU-vrUsuxk_Y_ZGeHSb2MnEAPjk/preview",
-        "thumbnail": "projects/draw-tattoo-salon/video-2.webp"
-      },
-      {
-        "title": "Helper NPC",
-        "embed": "https://drive.google.com/file/d/1B964mXZHzYwb2bKY0A5szfwhNtJNEAZp/preview",
-        "thumbnail": "projects/draw-tattoo-salon/video-3.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Card Shop Simulator",
-    "slug": "card-shop-simulator",
-    "category": "Simulation",
-    "featured": false,
-    "coverImage": "projects/card-shop-simulator/video-1.webp",
-    "screenshots": [],
-    "appIcon": null,
-    "summary": "An immersive first-person card shop simulation with a detailed city, a realistic store interior, animated customers, dynamic traffic and retail management mechanics.",
-    "description": "Card Shop Simulator is an immersive first-person business simulation that brings the experience of managing a trading card store to life. It combines retail management, customer interactions and trading card activities in a detailed urban environment with commercial buildings, vehicle traffic, landscaped streets and a fully furnished card shop. Players run the daily operations of the shop: serving customers, handling checkout and watching card enthusiasts compete at the gaming tables.",
-    "features": [
-      "Detailed 3D urban environment and architecture",
-      "Realistic card shop interior",
-      "Modular buildings and environment props",
-      "Dynamic vehicle traffic",
-      "First-person gameplay",
-      "Customer interactions and character animations",
-      "Trading card gameplay animations",
-      "Retail management and checkout",
-      "Shop progression and economy UI",
-      "Realistic texturing, materials and lighting"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "3D Modeling",
-      "Environment Art",
-      "Level Design",
-      "Lighting",
-      "Animation"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Portfolio demo",
-        "embed": "https://drive.google.com/file/d/1F2JYFlRAk4KzSnQqVtYQz8_QyJpodDO-/preview",
-        "thumbnail": "projects/card-shop-simulator/video-1.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Course of Death",
-    "slug": "course-of-death",
-    "category": "Action",
-    "featured": false,
-    "coverImage": "projects/course-of-death/01.webp",
-    "screenshots": [
-      "projects/course-of-death/02.webp",
-      "projects/course-of-death/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
-    "description": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
-    "features": [
-      "Zombie enemies",
-      "Deadly traps",
-      "Action combat",
-      "Boss hazards"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
     "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Dino Run",
-    "slug": "dino-run",
-    "category": "Endless Runner",
-    "featured": false,
-    "coverImage": "projects/dino-run/01.webp",
-    "screenshots": [
-      "projects/dino-run/02.webp",
-      "projects/dino-run/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
-    "description": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
-    "features": [
-      "Endless runner gameplay",
-      "Unlock and upgrade dinos",
-      "Many worlds",
-      "Daily tasks and leaderboards"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Photoshop",
-      "Illustrator"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Extreme Run: Industrial Roof 3D",
-    "slug": "extreme-run-rooftop",
-    "category": "Action",
-    "featured": false,
-    "coverImage": "projects/extreme-run-rooftop/01.webp",
-    "screenshots": [
-      "projects/extreme-run-rooftop/02.webp",
-      "projects/extreme-run-rooftop/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
-    "description": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
-    "features": [
-      "Rooftop parkour action",
-      "Precision jumps and flips",
-      "High-rise city environments",
-      "Obstacle-based stunt challenges"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "WebGL"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Gameplay demo",
-        "embed": "https://drive.google.com/file/d/10l2BpWIYUb6qfaFuZa0gqUAZSl58CA2R/preview",
-        "thumbnail": "projects/extreme-run-rooftop/video-1.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Fruit Match",
-    "slug": "fruit-match",
-    "category": "Match-3",
-    "featured": false,
-    "coverImage": "projects/fruit-match/01.webp",
-    "screenshots": [
-      "projects/fruit-match/02.webp",
-      "projects/fruit-match/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
-    "description": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
-    "features": [
-      "Match-3 gameplay",
-      "Powerful boosters",
-      "Hundreds of levels",
-      "Daily rewards and lucky spin"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Photoshop",
-      "Illustrator"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Gumball Drop",
-    "slug": "gumball-drop",
-    "category": "Puzzle",
-    "featured": false,
-    "coverImage": "projects/gumball-drop/01.webp",
-    "screenshots": [
-      "projects/gumball-drop/02.webp",
-      "projects/gumball-drop/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
-    "description": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
-    "features": [
-      "Drop and match puzzle",
-      "Spark and freeze boosters",
-      "Hundreds of levels",
-      "Daily rewards"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Match Decor",
-    "slug": "match-decor",
-    "category": "Match-3",
-    "featured": false,
-    "coverImage": "projects/match-decor/01.webp",
-    "screenshots": [
-      "projects/match-decor/02.webp",
-      "projects/match-decor/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
-    "description": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
-    "features": [
-      "Match and decorate",
-      "Powerful boosters",
-      "Hundreds of levels",
-      "Daily events"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Photoshop",
-      "Illustrator"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Animal Match",
-    "slug": "animal-match",
-    "category": "Match-3",
-    "featured": false,
-    "coverImage": "projects/animal-match/01.webp",
-    "screenshots": [
-      "projects/animal-match/02.webp",
-      "projects/animal-match/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
-    "description": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
-    "features": [
-      "1000+ levels",
-      "Powerful boosters and combos",
-      "Daily rewards and events",
-      "Cloud save"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Firebase",
-      "Unity Analytics"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Coloring Book for Kids",
-    "slug": "coloring-book",
-    "category": "Kids",
-    "featured": false,
-    "coverImage": "projects/coloring-book/01.webp",
-    "screenshots": [
-      "projects/coloring-book/02.webp",
-      "projects/coloring-book/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
-    "description": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
-    "features": [
-      "Huge colouring collection",
-      "Easy kid controls",
-      "Safe for kids"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "AdMob"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Cooking Master",
-    "slug": "cooking-master",
-    "category": "Simulation",
-    "featured": false,
-    "coverImage": "projects/cooking-master/01.webp",
-    "screenshots": [
-      "projects/cooking-master/02.webp",
-      "projects/cooking-master/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
-    "description": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
-    "features": [
-      "Hundreds of recipes",
-      "Time management levels",
-      "Combo system",
-      "Daily rewards"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Ludo Master",
-    "slug": "ludo-master",
-    "category": "Board Game",
-    "featured": false,
-    "coverImage": "projects/ludo-master/01.webp",
-    "screenshots": [
-      "projects/ludo-master/02.webp",
-      "projects/ludo-master/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
-    "description": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
-    "features": [
-      "Classic ludo gameplay",
-      "Online multiplayer",
-      "2 and 4 player modes",
-      "In-game economy"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Paper Doll Beauty World",
-    "slug": "paper-doll-beauty-world",
-    "category": "Casual",
-    "featured": false,
-    "coverImage": "projects/paper-doll-beauty-world/01.webp",
-    "screenshots": [
-      "projects/paper-doll-beauty-world/02.webp",
-      "projects/paper-doll-beauty-world/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Paper doll dress-up game with style, salon makeovers and story choices.",
-    "description": "Paper doll dress-up game with style, salon makeovers and story choices.",
-    "features": [
-      "DIY wardrobe",
-      "Salon makeovers",
-      "Story choices"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Scary Step Mother Escape",
-    "slug": "scary-stepmother-escape",
-    "category": "Horror",
-    "featured": false,
-    "coverImage": "projects/scary-stepmother-escape/01.webp",
-    "screenshots": [
-      "projects/scary-stepmother-escape/02.webp",
-      "projects/scary-stepmother-escape/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
-    "description": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
-    "features": [
-      "Horror atmosphere",
-      "Escape puzzles",
-      "Mission-based gameplay",
-      "Immersive sound"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Blender"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Demo",
-        "embed": "https://drive.google.com/file/d/1C_OkRnsLde_uyJ_hQBymzpUp_1td8XvO/preview",
-        "thumbnail": "projects/scary-stepmother-escape/video-1.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Words Crunch",
-    "slug": "words-crunch",
-    "category": "Word Game",
-    "featured": false,
-    "coverImage": "projects/words-crunch/01.webp",
-    "screenshots": [
-      "projects/words-crunch/02.webp",
-      "projects/words-crunch/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
-    "description": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
-    "features": [
-      "Swipe and build words",
-      "Daily rewards",
-      "Connect and compete with friends"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "AdMob",
-      "Unity IAP"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Zombie-SSC",
-    "slug": "zombie-ssc",
-    "category": "Shooter",
-    "featured": false,
-    "coverImage": "projects/zombie-ssc/01.webp",
-    "screenshots": [
-      "projects/zombie-ssc/02.webp",
-      "projects/zombie-ssc/03.webp",
-      "projects/zombie-ssc/04.webp"
-    ],
-    "appIcon": null,
-    "summary": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
-    "description": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
-    "features": [
-      "Sniper combat",
-      "Zombie waves",
-      "Weapon arsenal",
-      "Action missions"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Police Band Patrolling",
-    "slug": "police-band-patrolling",
-    "category": "Simulation",
-    "featured": false,
-    "coverImage": "projects/police-band-patrolling/01.webp",
-    "screenshots": [
-      "projects/police-band-patrolling/02.webp",
-      "projects/police-band-patrolling/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
-    "description": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
-    "features": [
-      "Checkpoint inspection",
-      "Vehicle and document checks",
-      "Smuggler missions"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Saudi Police Car Pursuit",
-    "slug": "saudi-police",
-    "category": "Action",
-    "featured": false,
-    "coverImage": "projects/saudi-police/01.webp",
-    "screenshots": [
-      "projects/saudi-police/02.webp",
-      "projects/saudi-police/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
-    "description": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
-    "features": [
-      "Desert and city missions",
-      "Camel race enforcement",
-      "Civilian rescue",
-      "Criminal chases"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Gameplay",
-        "embed": "https://drive.google.com/file/d/1Xw3d3vz76rc7FtrEDNrhRIFH8KT1q8iu/preview",
-        "thumbnail": "projects/saudi-police/video-1.webp"
-      }
-    ],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Talqa 2: Weekly Star",
-    "slug": "talqa-weekly-star",
-    "category": "Social",
-    "featured": false,
-    "coverImage": "projects/talqa-weekly-star/01.webp",
-    "screenshots": [
-      "projects/talqa-weekly-star/02.webp",
-      "projects/talqa-weekly-star/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
-    "description": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
-    "features": [
-      "Weekly rankings",
-      "Couple CP rankings",
-      "Send gifts and win",
-      "VIP frames and banners"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Vivas Funny Runner",
-    "slug": "vivas-funny-runner",
-    "category": "Endless Runner",
-    "featured": false,
-    "coverImage": "projects/vivas-funny-runner/01.webp",
-    "screenshots": [
-      "projects/vivas-funny-runner/02.webp",
-      "projects/vivas-funny-runner/03.webp"
-    ],
-    "appIcon": null,
-    "summary": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
-    "description": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
-    "features": [
-      "Endless runner",
-      "Epic challenges",
-      "Collect and upgrade"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Spine"
-    ],
-    "playStore": "",
-    "videos": [],
-    "needsDetail": false,
-    "published": true
-  },
-  {
-    "title": "Garage Simulator",
-    "slug": "garage-simulator",
-    "category": "Simulation",
-    "featured": false,
-    "coverImage": "projects/garage-simulator/video-1.webp",
-    "screenshots": [
-      "projects/garage-simulator/video-2.webp"
-    ],
-    "appIcon": null,
-    "summary": "Car garage simulator with a car controller and customer NPCs.",
-    "description": "Car garage simulator with a car controller and customer NPCs.",
-    "features": [
-      "Car controller",
-      "Customer NPC system with UI"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Customer NPC gameplay",
-        "embed": "https://drive.google.com/file/d/1NEfhhanhSHJQXBHwTUZzwK5Dua0-ywxG/preview",
-        "thumbnail": "projects/garage-simulator/video-1.webp"
-      },
-      {
-        "title": "Car controller",
-        "embed": "https://drive.google.com/file/d/1KBnBR7BEmwAPvWz0Mdd5BSo-rHqSKNEK/preview",
-        "thumbnail": "projects/garage-simulator/video-2.webp"
-      }
-    ],
-    "needsDetail": true,
-    "published": true
-  },
-  {
-    "title": "Crypto Miner: Garage to Moon",
-    "slug": "crypto-miner",
-    "category": "Idle Tycoon",
-    "featured": false,
-    "coverImage": "projects/crypto-miner/video-1.webp",
-    "screenshots": [],
-    "appIcon": null,
-    "summary": "Idle tycoon simulation where a humble garage mining setup grows into a high-tech crypto mining empire.",
-    "description": "An engaging idle tycoon simulation where players transform a humble garage mining setup into a high-tech crypto mining empire. Upgrade mining rigs, optimise hardware and software, customise workspaces, unlock advanced environments and grow earnings through active mining and passive progression.",
-    "features": [
-      "Upgrade mining rigs",
-      "Optimise hardware and software",
-      "Customise workspaces",
-      "Unlock advanced environments",
-      "Active and passive earnings"
-    ],
-    "technologies": [
-      "Unity",
-      "C#"
-    ],
-    "playStore": "",
-    "videos": [
-      {
-        "title": "Demo",
-        "embed": "https://drive.google.com/file/d/130qkCZ2WkiFHdElZ-yC8kBQeL1X7KMzE/preview",
-        "thumbnail": "projects/crypto-miner/video-1.webp"
-      }
-    ],
     "needsDetail": false,
     "published": true
   }
