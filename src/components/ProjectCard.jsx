@@ -48,7 +48,8 @@ function ProjectCard({ project, index, onOpen }) {
         className="cut-corners-lg focus-ring group relative block h-full w-full overflow-hidden border border-white/[0.09] bg-ink-850 text-left transition-colors duration-300 hover:border-brand-400/50"
         aria-label={`Open details for ${project.title}`}
       >
-        <div className="relative aspect-video overflow-hidden bg-ink-950">
+        <div className={`relative overflow-hidden bg-ink-950 ${cover ? "aspect-video" : "h-24"}`}>
+          {!cover && <div className="grid-background absolute inset-0 opacity-40" />}
           {cover && (
             <>
               <img src={cover} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-2xl" />

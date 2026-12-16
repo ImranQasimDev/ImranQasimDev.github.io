@@ -35,7 +35,9 @@ function ProjectVisual({
     <div
       className={`relative overflow-hidden bg-gradient-to-br ${visualStyle} ${
         large
-          ? "min-h-[260px] sm:min-h-[420px]"
+          ? coverUrl
+            ? "min-h-[260px] sm:min-h-[420px]"
+            : "min-h-[180px] sm:min-h-[220px]"
           : "aspect-video"
       }`}
     >
@@ -72,7 +74,7 @@ function ProjectVisual({
             <div
               className={`glass-panel grid place-items-center rounded-[2rem] border-brand-400/25 text-brand-300 shadow-2xl ${
                 large
-                  ? "h-32 w-32 text-6xl sm:h-40 sm:w-40 sm:text-7xl"
+                  ? "h-24 w-24 text-5xl sm:h-28 sm:w-28 sm:text-6xl"
                   : "h-24 w-24 text-5xl"
               }`}
             >
