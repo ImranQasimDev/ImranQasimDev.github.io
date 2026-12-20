@@ -247,6 +247,9 @@ function ProjectModal({
                 <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-300">
                   {project.category}
+                  {(project.platforms || []).length > 0 && (
+                    <span className="text-slate-400"> · {project.platforms.join(" / ")}</span>
+                  )}
                   <span className="text-slate-500"> · Brain Game Studio</span>
                 </p>
 

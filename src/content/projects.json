@@ -21,7 +21,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.garden.jelly.merge.game",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Boomerang Hero: Hit Master",
@@ -45,7 +48,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.boomerang.hero.hit.master",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Color Puzzle Connect: Match 3D",
@@ -69,7 +75,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.connect.electric.pole",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Baby Care Business tycoon",
@@ -95,7 +104,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.baby.care.business.tycoon",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Idle Store: Sell the Candy",
@@ -119,7 +131,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.idle.store.sell.the.candy",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Crazy Dino very safe park 3D",
@@ -144,7 +159,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.safe.zoo.worker.game",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Vegetable Rack Sort",
@@ -167,7 +185,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.vegetable.rack.sort",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "My Toy Shop Manager: Store Sim",
@@ -193,7 +214,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.my.toy.shop.manager.fun.game",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Mountain Snow Adventure 3D",
@@ -217,7 +241,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.mountain.snow.adventure",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Woman Simulator: Family Life",
@@ -241,7 +268,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.woman.simulator.family.life",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Draw tattoo saloon",
@@ -266,7 +296,10 @@
     "playStore": "https://play.google.com/store/apps/details?id=com.bgs.draw.tattoo.saloon",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Pixel Lounge: Net Cafe Tycoon",
@@ -292,7 +325,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: cafe management loop, upgrades and customer systems",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Good Deeds Quest",
@@ -318,7 +355,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: mini games, learning activities and reward progression",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Collector Card Store 3D",
@@ -354,7 +395,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: first-person gameplay, shop systems, traffic and environment setup",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Trap Gauntlet: Zombie Run",
@@ -379,7 +424,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: 2D combat, traps, enemies and level flow",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Raptor Dash Worlds",
@@ -406,7 +455,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: runner controller, character upgrades and daily tasks",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Skyline Parkour 3D",
@@ -432,7 +485,12 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: parkour controller, stunts and WebGL build",
+    "platforms": [
+      "Android",
+      "WebGL"
+    ]
   },
   {
     "title": "Juicy Swap Saga",
@@ -459,7 +517,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: match-3 board logic, boosters and daily rewards",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Candy Tube Drop",
@@ -484,7 +546,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: drop-and-match puzzle logic and boosters",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Tile & Style Match",
@@ -511,7 +577,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: match-3 gameplay, decoration flow and boosters",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Critter Crush Puzzle",
@@ -538,7 +608,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: match-3 combos, Firebase cloud save and analytics",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Doodle Paint Kids",
@@ -563,7 +637,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: colouring tools, kid-friendly UI and AdMob ads",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Kitchen Rush Chef",
@@ -588,7 +666,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: time-management levels, recipes and combo system",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Royal Dice Ludo",
@@ -613,7 +695,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: ludo rules, online multiplayer and in-game economy",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Dress-Up Diary",
@@ -637,7 +723,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: dress-up and salon mechanics, story choices",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Haunted House Escape",
@@ -663,7 +753,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: first-person controller, escape puzzles and missions",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Word Swipe Quest",
@@ -689,7 +783,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: word-swipe mechanic, daily rewards, AdMob and IAP",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Dead Zone Sniper",
@@ -714,7 +812,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: sniper shooting, zombie waves and weapon system",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Border Checkpoint Patrol",
@@ -738,7 +840,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: checkpoint inspection gameplay and missions",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Desert Patrol: Police Chase",
@@ -763,7 +869,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: police car controller, chases and missions",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Weekly Spotlight Event",
@@ -788,7 +898,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: weekly ranking event, gifting and reward UI",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Fantasy Dash Runner",
@@ -813,7 +927,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: runner gameplay, Spine animation and upgrades",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Car Fix Garage Sim",
@@ -836,7 +954,11 @@
     "playStore": "",
     "videos": [],
     "needsDetail": true,
-    "published": true
+    "published": true,
+    "role": "Unity developer: car controller and customer NPC system with UI",
+    "platforms": [
+      "Android"
+    ]
   },
   {
     "title": "Mining Rig Tycoon",
@@ -862,6 +984,10 @@
     "playStore": "",
     "videos": [],
     "needsDetail": false,
-    "published": true
+    "published": true,
+    "role": "Unity developer: idle economy, rig upgrades and progression",
+    "platforms": [
+      "Android"
+    ]
   }
 ]

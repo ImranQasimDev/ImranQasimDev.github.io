@@ -68,6 +68,11 @@ function ProjectCard({ project, index, onOpen }) {
             <span className="cut-corners-sm bg-ink-950/85 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-brand-300 backdrop-blur">
               {project.category}
             </span>
+            {(project.platforms || []).map((platform) => (
+              <span key={platform} className="cut-corners-sm bg-ink-950/85 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-slate-300 backdrop-blur">
+                {platform}
+              </span>
+            ))}
             {project.featured && (
               <span className="cut-corners-sm bg-gold-400 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-ink-950">
                 ★ Featured

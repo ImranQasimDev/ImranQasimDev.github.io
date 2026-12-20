@@ -107,10 +107,12 @@ function ProjectForm({ project, onChange, onDelete, onDuplicate, slugTaken }) {
       <Panel title="Text">
         <div className="grid gap-4">
           <TextArea label="Summary (card text)" value={project.summary} onChange={set("summary")} rows={2} />
+          <TextInput label="My role" value={project.role} onChange={set("role")} placeholder="Unity developer: gameplay, UI…" />
           <TextArea label="Full description" value={project.description} onChange={set("description")} rows={5} />
           <div className="grid gap-4 sm:grid-cols-2">
             <LinesInput label="Key features" value={project.features} onChange={set("features")} rows={6} />
             <TagsInput label="Technologies" value={project.technologies} onChange={set("technologies")} />
+            <TagsInput label="Platforms" value={project.platforms} onChange={set("platforms")} />
           </div>
         </div>
       </Panel>

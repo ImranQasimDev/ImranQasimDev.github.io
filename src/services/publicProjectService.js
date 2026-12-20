@@ -123,6 +123,11 @@ function normalizeProject(
         data.technologies,
       ),
 
+    platforms:
+      normalizeStringArray(
+        data.platforms,
+      ),
+
     coverImage:
       normalizeMediaAsset(
         data.coverImage,
