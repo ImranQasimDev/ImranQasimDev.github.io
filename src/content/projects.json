@@ -267,5 +267,601 @@
     "videos": [],
     "needsDetail": false,
     "published": true
+  },
+  {
+    "title": "Pixel Lounge: Net Cafe Tycoon",
+    "slug": "net-cafe-tycoon",
+    "category": "Simulation",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
+    "description": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
+    "features": [
+      "Cafe management",
+      "Upgrade and customise",
+      "Customer service",
+      "Daily tasks and rewards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Blender"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Good Deeds Quest",
+    "slug": "good-deeds-quest",
+    "category": "Educational",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
+    "description": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
+    "features": [
+      "Islamic learning content",
+      "Fun mini games",
+      "Good manners activities",
+      "Rewards and progression"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Collector Card Store 3D",
+    "slug": "collector-card-store",
+    "category": "Simulation",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "An immersive first-person card shop simulation with a detailed city, a realistic store interior, animated customers, dynamic traffic and retail management mechanics.",
+    "description": "Collector Card Store 3D is an immersive first-person business simulation that brings the experience of managing a trading card store to life. It combines retail management, customer interactions and trading card activities in a detailed urban environment with commercial buildings, vehicle traffic, landscaped streets and a fully furnished card shop. Players run the daily operations of the shop: serving customers, handling checkout and watching card enthusiasts compete at the gaming tables.",
+    "features": [
+      "Detailed 3D urban environment and architecture",
+      "Realistic card shop interior",
+      "Modular buildings and environment props",
+      "Dynamic vehicle traffic",
+      "First-person gameplay",
+      "Customer interactions and character animations",
+      "Trading card gameplay animations",
+      "Retail management and checkout",
+      "Shop progression and economy UI",
+      "Realistic texturing, materials and lighting"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "3D Modeling",
+      "Environment Art",
+      "Level Design",
+      "Lighting",
+      "Animation"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Trap Gauntlet: Zombie Run",
+    "slug": "trap-gauntlet",
+    "category": "Action",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
+    "description": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
+    "features": [
+      "Zombie enemies",
+      "Deadly traps",
+      "Action combat",
+      "Boss hazards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Raptor Dash Worlds",
+    "slug": "raptor-dash",
+    "category": "Endless Runner",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
+    "description": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
+    "features": [
+      "Endless runner gameplay",
+      "Unlock and upgrade dinos",
+      "Many worlds",
+      "Daily tasks and leaderboards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Skyline Parkour 3D",
+    "slug": "skyline-parkour",
+    "category": "Action",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
+    "description": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
+    "features": [
+      "Rooftop parkour action",
+      "Precision jumps and flips",
+      "High-rise city environments",
+      "Obstacle-based stunt challenges"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "WebGL"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Juicy Swap Saga",
+    "slug": "juicy-swap-saga",
+    "category": "Match-3",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
+    "description": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
+    "features": [
+      "Match-3 gameplay",
+      "Powerful boosters",
+      "Hundreds of levels",
+      "Daily rewards and lucky spin"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Candy Tube Drop",
+    "slug": "candy-tube-drop",
+    "category": "Puzzle",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
+    "description": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
+    "features": [
+      "Drop and match puzzle",
+      "Spark and freeze boosters",
+      "Hundreds of levels",
+      "Daily rewards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Tile & Style Match",
+    "slug": "tile-style-match",
+    "category": "Match-3",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
+    "description": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
+    "features": [
+      "Match and decorate",
+      "Powerful boosters",
+      "Hundreds of levels",
+      "Daily events"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Critter Crush Puzzle",
+    "slug": "critter-crush",
+    "category": "Match-3",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
+    "description": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
+    "features": [
+      "1000+ levels",
+      "Powerful boosters and combos",
+      "Daily rewards and events",
+      "Cloud save"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Firebase",
+      "Unity Analytics"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Doodle Paint Kids",
+    "slug": "doodle-paint-kids",
+    "category": "Kids",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
+    "description": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
+    "features": [
+      "Huge colouring collection",
+      "Easy kid controls",
+      "Safe for kids"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "AdMob"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Kitchen Rush Chef",
+    "slug": "kitchen-rush-chef",
+    "category": "Simulation",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
+    "description": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
+    "features": [
+      "Hundreds of recipes",
+      "Time management levels",
+      "Combo system",
+      "Daily rewards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Royal Dice Ludo",
+    "slug": "royal-dice-ludo",
+    "category": "Board Game",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
+    "description": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
+    "features": [
+      "Classic ludo gameplay",
+      "Online multiplayer",
+      "2 and 4 player modes",
+      "In-game economy"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Dress-Up Diary",
+    "slug": "dress-up-diary",
+    "category": "Casual",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Paper doll dress-up game with style, salon makeovers and story choices.",
+    "description": "Paper doll dress-up game with style, salon makeovers and story choices.",
+    "features": [
+      "DIY wardrobe",
+      "Salon makeovers",
+      "Story choices"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Haunted House Escape",
+    "slug": "haunted-house-escape",
+    "category": "Horror",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
+    "description": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
+    "features": [
+      "Horror atmosphere",
+      "Escape puzzles",
+      "Mission-based gameplay",
+      "Immersive sound"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Blender"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Word Swipe Quest",
+    "slug": "word-swipe-quest",
+    "category": "Word Game",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
+    "description": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
+    "features": [
+      "Swipe and build words",
+      "Daily rewards",
+      "Connect and compete with friends"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "AdMob",
+      "Unity IAP"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Dead Zone Sniper",
+    "slug": "dead-zone-sniper",
+    "category": "Shooter",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
+    "description": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
+    "features": [
+      "Sniper combat",
+      "Zombie waves",
+      "Weapon arsenal",
+      "Action missions"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Border Checkpoint Patrol",
+    "slug": "border-checkpoint-patrol",
+    "category": "Simulation",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
+    "description": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
+    "features": [
+      "Checkpoint inspection",
+      "Vehicle and document checks",
+      "Smuggler missions"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Desert Patrol: Police Chase",
+    "slug": "desert-patrol",
+    "category": "Action",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
+    "description": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
+    "features": [
+      "Desert and city missions",
+      "Camel race enforcement",
+      "Civilian rescue",
+      "Criminal chases"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Weekly Spotlight Event",
+    "slug": "weekly-spotlight-event",
+    "category": "Social",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
+    "description": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
+    "features": [
+      "Weekly rankings",
+      "Couple CP rankings",
+      "Send gifts and win",
+      "VIP frames and banners"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Fantasy Dash Runner",
+    "slug": "fantasy-dash-runner",
+    "category": "Endless Runner",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
+    "description": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
+    "features": [
+      "Endless runner",
+      "Epic challenges",
+      "Collect and upgrade"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Spine"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
+  },
+  {
+    "title": "Car Fix Garage Sim",
+    "slug": "car-fix-garage",
+    "category": "Simulation",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Car garage simulator with a car controller and customer NPCs.",
+    "description": "Car garage simulator with a car controller and customer NPCs.",
+    "features": [
+      "Car controller",
+      "Customer NPC system with UI"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": true,
+    "published": true
+  },
+  {
+    "title": "Mining Rig Tycoon",
+    "slug": "mining-rig-tycoon",
+    "category": "Idle Tycoon",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": null,
+    "summary": "Idle tycoon simulation where a humble garage mining setup grows into a high-tech crypto mining empire.",
+    "description": "An engaging idle tycoon simulation where players transform a humble garage mining setup into a high-tech crypto mining empire. Upgrade mining rigs, optimise hardware and software, customise workspaces, unlock advanced environments and grow earnings through active mining and passive progression.",
+    "features": [
+      "Upgrade mining rigs",
+      "Optimise hardware and software",
+      "Customise workspaces",
+      "Unlock advanced environments",
+      "Active and passive earnings"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true
   }
 ]

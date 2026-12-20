@@ -247,6 +247,7 @@ function ProjectModal({
                 <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-300">
                   {project.category}
+                  <span className="text-slate-500"> · Brain Game Studio</span>
                 </p>
 
                 <h3
