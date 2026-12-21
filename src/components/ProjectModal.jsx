@@ -236,7 +236,7 @@ function ProjectModal({
           <div className="p-6 sm:p-8">
             <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
               <div className="flex items-start gap-4">
-                {project.appIcon && (
+                {project.appIcon && project.coverImage?.url && (
                   <img
                     src={project.appIcon}
                     alt=""
@@ -247,6 +247,10 @@ function ProjectModal({
                 <div>
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-300">
                   {project.category}
+                  {(project.platforms || []).length > 0 && (
+                    <span className="text-slate-400"> · {project.platforms.join(" / ")}</span>
+                  )}
+                  <span className="text-slate-500"> · Brain Game Studio</span>
                 </p>
 
                 <h3
@@ -264,7 +268,7 @@ function ProjectModal({
 
                   <div>
                     <p className="text-xs uppercase tracking-[0.12em] text-slate-500">
-                      My Role
+                      My work at Brain Game Studio
                     </p>
 
                     <p className="mt-1 text-sm font-medium text-slate-200">

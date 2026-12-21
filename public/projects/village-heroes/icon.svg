@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#3f6212"/></linearGradient>
+<radialGradient id="gl" cx=".3" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#gl)"/>
+<path d="M60 420 L60 290 L40 290 L120 210 L200 290 L180 290 L180 420Z" fill="#fef3c7" stroke="#1e1b3a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 290 L120 210 L200 290" fill="none" stroke="#b91c1c" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="340" width="40" height="80" fill="#92400e" stroke="#1e1b3a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 160 L420 160 L420 280 Q420 360 360 400 Q300 360 300 280Z" fill="#3b82f6" stroke="#1e1b3a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360.0,217.0 372.7,247.5 405.7,250.2 380.5,271.7 388.2,303.8 360.0,286.6 331.8,303.8 339.5,271.7 314.3,250.2 347.3,247.5" fill="#facc15" stroke="#1e1b3a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 440 L512 440" stroke="#365314" stroke-width="40"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#15803d"/></linearGradient>
+<radialGradient id="gl" cx=".3" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#gl)"/>
+<path d="M256 170 Q180 120 90 140 L90 400 Q180 380 256 420 Q332 380 422 400 L422 140 Q332 120 256 170Z" fill="#fff" stroke="#1e1b3a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 170 L256 420" stroke="#1e1b3a" stroke-width="10"/>
+<path d="M120 200 Q180 190 226 210 M120 250 Q180 240 226 260 M120 300 Q180 290 226 310" stroke="#94a3b8" stroke-width="10" stroke-linecap="round" fill="none"/>
+<text x="340" y="320" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="96" fill="#16a34a">Ab</text>
+<path d="M400 74 Q404.68 95.32 426 100 Q404.68 104.68 400 126 Q395.32 104.68 374 100 Q395.32 95.32 400 74Z" fill="#fff"/><path d="M120 72 Q123.24 86.76 138 90 Q123.24 93.24 120 108 Q116.76 93.24 102 90 Q116.76 86.76 120 72Z" fill="#fff"/>
+</g>
+</svg>

@@ -49,6 +49,9 @@ function ProjectCard({ project, index, onOpen }) {
         aria-label={`Open details for ${project.title}`}
       >
         <div className={`relative overflow-hidden bg-ink-950 ${cover ? "aspect-video" : "h-24"}`}>
+          {!cover && project.appIcon && (
+            <img src={project.appIcon} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 h-full w-full scale-150 object-cover opacity-30 blur-2xl" />
+          )}
           {!cover && <div className="grid-background absolute inset-0 opacity-40" />}
           {cover && (
             <>
@@ -68,6 +71,11 @@ function ProjectCard({ project, index, onOpen }) {
             <span className="cut-corners-sm bg-ink-950/85 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-brand-300 backdrop-blur">
               {project.category}
             </span>
+            {(project.platforms || []).map((platform) => (
+              <span key={platform} className="cut-corners-sm bg-ink-950/85 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-slate-300 backdrop-blur">
+                {platform}
+              </span>
+            ))}
             {project.featured && (
               <span className="cut-corners-sm bg-gold-400 px-2.5 py-1 font-display text-[10px] font-bold uppercase tracking-[0.18em] text-ink-950">
                 ★ Featured
@@ -98,7 +106,7 @@ function ProjectCard({ project, index, onOpen }) {
         <div className="relative p-5 pt-4">
           <div className="flex items-center gap-3">
             {project.appIcon && (
-              <img src={project.appIcon} alt="" loading="lazy" className="-mt-10 h-14 w-14 shrink-0 rounded-xl border-2 border-ink-850 shadow-lg" />
+              <img src={project.appIcon} alt="" loading="lazy" className="-mt-10 h-16 w-16 shrink-0 rounded-2xl border-2 border-ink-850 shadow-lg transition duration-300 group-hover:scale-110" />
             )}
             <h3 className="font-display text-xl font-bold uppercase leading-tight tracking-wide text-white">{project.title}</h3>
           </div>

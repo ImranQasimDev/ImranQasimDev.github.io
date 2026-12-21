@@ -11,6 +11,7 @@ import {
 
 import {
   FiAlertCircle,
+  FiBriefcase,
   FiFolder,
 } from "react-icons/fi";
 
@@ -214,6 +215,26 @@ function Projects() {
           title={`${projects.length} games & apps. Pick one to play.`}
           description="Mobile, AR, VR and WebGL titles I have built. Open any card for its features, tools and store link."
         />
+
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.4 }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="cut-corners -mt-6 mb-12 flex max-w-3xl items-start gap-4 border border-brand-400/30 bg-brand-400/[0.06] px-5 py-4"
+        >
+          <span className="grid h-10 w-10 shrink-0 place-items-center bg-brand-400 text-lg text-ink-950">
+            <FiBriefcase />
+          </span>
+          <div>
+            <p className="font-display text-sm font-bold uppercase tracking-[0.18em] text-brand-300">
+              Built at Brain Game Studio, Lahore
+            </p>
+            <p className="mt-1.5 text-sm leading-6 text-slate-300">
+              I worked on these projects while working at Brain Game Studio. Games on Google Play keep their store names; other projects are shown under different names.
+            </p>
+          </div>
+        </motion.div>
 
         {loading && (
           <ProjectsLoading />

@@ -200,7 +200,7 @@ function Hero() {
                 className="cut-corners focus-ring inline-flex items-center gap-3 border border-white/15 bg-white/[0.04] px-7 py-4 font-display text-sm font-bold uppercase tracking-[0.18em] text-white transition hover:border-gold-400 hover:text-gold-300"
               >
                 <FiDownload />
-                Resume
+                Download CV
               </a>
             )}
 
