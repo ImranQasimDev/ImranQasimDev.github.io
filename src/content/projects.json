@@ -6,7 +6,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/garden-jelly-merge/icon.svg",
     "summary": "Drop, match and merge colourful jelly pieces to clear the board, with boosters and increasingly tricky puzzles.",
     "description": "Jelly Merge Game",
     "features": [
@@ -33,7 +33,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/boomerang-hero/icon.svg",
     "summary": "Aim, throw and catch: a timing-based boomerang action game across many target levels.",
     "description": "Got a boomerang? Then you know what to do.",
     "features": [
@@ -60,7 +60,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/color-puzzle-connect/icon.svg",
     "summary": "Connect matching colours and fill every board in a relaxing 3D logic puzzle that grows harder each level.",
     "description": "Welcome to J Connect, a beautifully crafted puzzle game where every connection creates a satisfying flow of color. If you enjoy relaxing games, mind games, brain puzzle challenges, and calming experiences like Flow Free, I Love Hue, Two Dots, or Color Match, you'll instantly feel at home.",
     "features": [
@@ -87,7 +87,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/baby-care-tycoon/icon.svg",
     "summary": "Idle daycare simulator: build a nursery, care for babies, hire staff and grow a baby care empire.",
     "description": "Welcome to Baby Care Business Tycoon, a fun idle daycare simulator where you build, manage, and expand your own baby care empire. Start with a small nursery, welcome families, and take care of adorable babies as your business grows.",
     "features": [
@@ -116,7 +116,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/idle-candy-store/icon.svg",
     "summary": "Idle candy tycoon: make cotton candy and lollipops, serve customers and upgrade machines to grow the shop.",
     "description": "Welcome to Idle Store: Sell the Candy, a fun and relaxing idle candy tycoon game! Build and manage your own candy store, make delicious cotton candy and colourful lollipops, and serve happy customers to earn coins. Upgrade your candy machines, boost production, unlock new areas, and grow your small candy shop into a successful candy business. Enjoy satisfying candy-making, store management, and idle factory gameplay as you expand your sweet empire and become the ultimate candy tycoon!",
     "features": [
@@ -143,7 +143,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/crazy-dino-park/icon.svg",
     "summary": "Run a safe dinosaur park: feed the dinos, fix cages, stop leaks, sell tickets and serve customers.",
     "description": "Welcome to the dino park game, where your job is to manage the park by giving food, water, and all necessary stuff to the dinosaurs to make a very safe dino park for customers. Serve tickets and food to customers to make them happy and to grow your dino park business.  Clean and clear tables before customers are seated at the table. If water leakage happens, then stop it right away by picking up the tool from the storeroom. Pick up a hammer and fix the cage if it has any flaws. Sell tickets to customers as much as you can to new customers. Switch roles anytime you want; become the caretaker of dinos or the ticket manager. Remove garbage from the park to keep it clean. Run the park, make progress, and earn as much money in the game as you can.",
     "features": [
@@ -171,7 +171,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/vegetable-rack-sort/icon.svg",
     "summary": "Sort colourful vegetables from the floor into racks and keep every shelf in the shop neat.",
     "description": "Sort colorful veggies from the floor into the racks. Organize your shop, complete sorting tasks, and keep every shelf neat!",
     "features": [
@@ -197,7 +197,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/toy-shop-manager/icon.svg",
     "summary": "Toy store simulator: stock shelves, help customers, fix toys and unlock new parts of the shop.",
     "description": "Welcome to your new toy store! In this shop simulator, you start small and build a place where every visit feels like a little adventure. Whether you imagine a big bad toy store, a 95 toy store, or simply my toy store, your goal is the same: keep the shelves full, help customers, fix toys, earn money, and grow.",
     "features": [
@@ -226,7 +226,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/mountain-snow-adventure/icon.svg",
     "summary": "Winter sports in 3D: skiing, snowboarding, wingsuit flying and hang gliding across snowy mountains.",
     "description": "Experience the thrill of an exciting winter sports game packed with skiing, snowboarding, wingsuit flying, and hang gliding. Race down snowy mountain slopes, master challenging ski and snowboard tracks, or take to the sky in thrilling wingsuit and hang glider adventures. Enjoy fast-paced ski racing, snowboarding, extreme sports, snow racing, and flying challenges across beautiful winter environments. Master every sport, complete exciting levels, and become the ultimate winter sports champion!",
     "features": [
@@ -253,7 +253,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/woman-simulator-family-life/icon.svg",
     "summary": "Relaxing home simulator: clean, cook, wash and iron through daily family-life routines.",
     "description": "Welcome to Woman Simulator: Family Life, a relaxing wife simulator where you manage daily household chores and enjoy virtual family life. Experience fun housewife simulator gameplay as you clean your home, wash dishes, do laundry, iron clothes, and prepare breakfast.",
     "features": [
@@ -280,7 +280,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/draw-tattoo-salon/icon.svg",
     "summary": "Run a tattoo salon: take client requests, draw their designs with precision and grow your studio.",
     "description": "Run your own tattoo salon and create amazing tattoos for customers! Welcome clients with different tattoo requests, carefully draw their designs, and complete each tattoo with precision. Keep your customers happy, improve your skills, and become the best tattoo artist in town. Enjoy relaxing and satisfying tattoo-drawing gameplay as you build your dream tattoo studio!",
     "features": [
@@ -308,7 +308,7 @@
     "featured": true,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/net-cafe-tycoon/icon.svg",
     "summary": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
     "description": "Run your own internet cafe: serve customers, upgrade PCs and furniture, hire staff and expand into the best gaming hub in the city.",
     "features": [
@@ -338,7 +338,7 @@
     "featured": true,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/good-deeds-quest/icon.svg",
     "summary": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
     "description": "Islamic educational adventure for kids and families: learn duas, surahs, hadith and good manners through mini games and activities.",
     "features": [
@@ -368,7 +368,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/collector-card-store/icon.svg",
     "summary": "An immersive first-person card shop simulation with a detailed city, a realistic store interior, animated customers, dynamic traffic and retail management mechanics.",
     "description": "Collector Card Store 3D is an immersive first-person business simulation that brings the experience of managing a trading card store to life. It combines retail management, customer interactions and trading card activities in a detailed urban environment with commercial buildings, vehicle traffic, landscaped streets and a fully furnished card shop. Players run the daily operations of the shop: serving customers, handling checkout and watching card enthusiasts compete at the gaming tables.",
     "features": [
@@ -408,7 +408,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/trap-gauntlet/icon.svg",
     "summary": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
     "description": "Fast 2D side-scrolling action game: dodge traps, fight zombies with powerful weapons and survive obstacle-filled levels.",
     "features": [
@@ -437,7 +437,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/raptor-dash/icon.svg",
     "summary": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
     "description": "Endless runner across many worlds: dodge obstacles, defeat enemies, collect rewards and unlock and upgrade dinosaurs.",
     "features": [
@@ -468,7 +468,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/skyline-parkour/icon.svg",
     "summary": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
     "description": "Rooftop parkour: run, jump and flip across high-rise buildings with precise jumps and plank-run challenges.",
     "features": [
@@ -499,7 +499,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/juicy-swap-saga/icon.svg",
     "summary": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
     "description": "Juicy match-3 puzzle with boosters, hundreds of levels, daily rewards and a lucky spin.",
     "features": [
@@ -530,7 +530,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/candy-tube-drop/icon.svg",
     "summary": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
     "description": "Drop and match colourful gumballs into tubes, using spark and freeze boosters to beat tricky levels.",
     "features": [
@@ -559,7 +559,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/tile-style-match/icon.svg",
     "summary": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
     "description": "Match-3 puzzle where you clear levels and decorate rooms, with boosters and daily events.",
     "features": [
@@ -590,7 +590,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/critter-crush/icon.svg",
     "summary": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
     "description": "Match-3 puzzle with cute animals, boosters, 1000+ levels and daily events.",
     "features": [
@@ -621,7 +621,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/doodle-paint-kids/icon.svg",
     "summary": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
     "description": "Kid-friendly colouring app with princesses, unicorns, robots, animals, dinosaurs and more.",
     "features": [
@@ -650,7 +650,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/kitchen-rush-chef/icon.svg",
     "summary": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
     "description": "Fast restaurant cooking game: cook recipes, serve combos, unlock food worlds and claim daily rewards.",
     "features": [
@@ -679,7 +679,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/royal-dice-ludo/icon.svg",
     "summary": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
     "description": "Classic ludo with single player, 2 and 4 player modes, online multiplayer and customisation.",
     "features": [
@@ -708,7 +708,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/dress-up-diary/icon.svg",
     "summary": "Paper doll dress-up game with style, salon makeovers and story choices.",
     "description": "Paper doll dress-up game with style, salon makeovers and story choices.",
     "features": [
@@ -736,7 +736,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/haunted-house-escape/icon.svg",
     "summary": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
     "description": "First-person horror escape: solve puzzles, avoid paranormal threats and escape a mysterious house.",
     "features": [
@@ -766,7 +766,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/word-swipe-quest/icon.svg",
     "summary": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
     "description": "Swipe-to-build word puzzle with daily rewards, social sharing and hundreds of levels.",
     "features": [
@@ -796,7 +796,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/dead-zone-sniper/icon.svg",
     "summary": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
     "description": "First-person zombie shooter: sniper combat, zombie waves, a weapon arsenal and action missions.",
     "features": [
@@ -825,7 +825,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/border-checkpoint-patrol/icon.svg",
     "summary": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
     "description": "Border patrol simulator: inspect checkpoints, verify vehicles and documents and stop smugglers.",
     "features": [
@@ -853,7 +853,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/desert-patrol/icon.svg",
     "summary": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
     "description": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
     "features": [
@@ -882,7 +882,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/weekly-spotlight-event/icon.svg",
     "summary": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
     "description": "Weekly social competition feature with exclusive banners, couple rankings, gifting and VIP rewards.",
     "features": [
@@ -911,7 +911,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/fantasy-dash-runner/icon.svg",
     "summary": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
     "description": "Colourful endless runner: run, jump and dodge through fantasy worlds while collecting coins and upgrades.",
     "features": [
@@ -940,7 +940,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/car-fix-garage/icon.svg",
     "summary": "Car garage simulator with a car controller and customer NPCs.",
     "description": "Car garage simulator with a car controller and customer NPCs.",
     "features": [
@@ -967,7 +967,7 @@
     "featured": false,
     "coverImage": null,
     "screenshots": [],
-    "appIcon": null,
+    "appIcon": "projects/mining-rig-tycoon/icon.svg",
     "summary": "Idle tycoon simulation where a humble garage mining setup grows into a high-tech crypto mining empire.",
     "description": "An engaging idle tycoon simulation where players transform a humble garage mining setup into a high-tech crypto mining empire. Upgrade mining rigs, optimise hardware and software, customise workspaces, unlock advanced environments and grow earnings through active mining and passive progression.",
     "features": [

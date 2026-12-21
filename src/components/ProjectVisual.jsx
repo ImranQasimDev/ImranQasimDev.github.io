@@ -73,12 +73,24 @@ function ProjectVisual({
           <div className="absolute inset-0 grid place-items-center">
             <div
               className={`glass-panel grid place-items-center rounded-[2rem] border-brand-400/25 text-brand-300 shadow-2xl ${
-                large
+                project.appIcon
+                  ? large
+                    ? "h-32 w-32 overflow-hidden sm:h-40 sm:w-40"
+                    : "h-28 w-28 overflow-hidden"
+                  : large
                   ? "h-24 w-24 text-5xl sm:h-28 sm:w-28 sm:text-6xl"
                   : "h-24 w-24 text-5xl"
               }`}
             >
-              <Icon />
+              {project.appIcon ? (
+                <img
+                  src={project.appIcon}
+                  alt={`${project.title} icon`}
+                  className="h-full w-full rounded-[2rem] object-cover"
+                />
+              ) : (
+                <Icon />
+              )}
             </div>
           </div>
         </>

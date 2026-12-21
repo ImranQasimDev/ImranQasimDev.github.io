@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<radialGradient id="gl" cx=".3" cy=".2" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#gl)"/>
+<polygon points="406.0,230.0 373.7,253.4 394.6,287.4 355.8,296.7 362.1,336.1 322.7,329.8 313.4,368.6 279.4,347.7 256.0,380.0 232.6,347.7 198.6,368.6 189.3,329.8 149.9,336.1 156.2,296.7 117.4,287.4 138.3,253.4 106.0,230.0 138.3,206.6 117.4,172.6 156.2,163.3 149.9,123.9 189.3,130.2 198.6,91.4 232.6,112.3 256.0,80.0 279.4,112.3 313.4,91.4 322.7,130.2 362.1,123.9 355.8,163.3 394.6,172.6 373.7,206.6" fill="#cbd5e1" stroke="#1e1b3a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="230" r="70" fill="#94a3b8" stroke="#1e1b3a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="230" r="20" fill="#1e1b3a"/>
+<path d="M150 470 L150 400 Q150 370 170 370 L170 330 Q170 316 182 316 Q194 316 194 330 L194 360 L194 300 Q194 286 206 286 Q218 286 218 300 L218 360 L218 296 Q218 282 230 282 Q242 282 242 296 L242 362 L242 316 Q242 302 254 302 Q266 302 266 316 L266 420 L266 470Z" fill="#84cc16" stroke="#1e1b3a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

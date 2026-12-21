@@ -236,7 +236,7 @@ function ProjectModal({
           <div className="p-6 sm:p-8">
             <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
               <div className="flex items-start gap-4">
-                {project.appIcon && (
+                {project.appIcon && project.coverImage?.url && (
                   <img
                     src={project.appIcon}
                     alt=""
