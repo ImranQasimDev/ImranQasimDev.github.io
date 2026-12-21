@@ -231,7 +231,7 @@ function Projects() {
               Built at Brain Game Studio, Lahore
             </p>
             <p className="mt-1.5 text-sm leading-6 text-slate-300">
-              I worked on these projects while working at Brain Game Studio. Games on Google Play keep their store names; other projects are shown under different names.
+              I worked on these projects while working at Brain Game Studio. Released games keep their real names; other projects are shown under different names.
             </p>
           </div>
         </motion.div>
