@@ -313,37 +313,6 @@
     "role": "Unity developer: tattoo drawing tools, customer orders and salon upgrades"
   },
   {
-    "title": "Airtime Academy",
-    "slug": "airtime-academy",
-    "category": "Educational",
-    "featured": true,
-    "coverImage": null,
-    "screenshots": [],
-    "appIcon": "projects/airtime-academy/icon.svg",
-    "summary": "Physics-based educational game about handling large inflatable structures: deflating, flattening, folding and rolling, plus setup, anchoring and inspection procedures.",
-    "description": "Welcome to Airtime Academy, an educational game where learning meets hands-on fun. Discover how air pressure, balance, resistance, symmetry, and motion work through engaging physics-based challenges.",
-    "features": [
-      "Physics-based inflatable handling",
-      "Folding and unfolding mechanics",
-      "Anchoring and stake installation",
-      "Inflation and placard checks",
-      "Inspection and sanitation modules"
-    ],
-    "technologies": [
-      "Unity",
-      "C#",
-      "Physics"
-    ],
-    "playStore": "https://play.google.com/store/apps/details?id=com.bgs.airtimeacademy",
-    "videos": [],
-    "needsDetail": false,
-    "published": true,
-    "role": "Unity developer: physics-based inflatable handling, training modules and quizzes",
-    "platforms": [
-      "Android"
-    ]
-  },
-  {
     "title": "Pixel Lounge: Net Cafe Tycoon",
     "slug": "net-cafe-tycoon",
     "category": "Simulation",
