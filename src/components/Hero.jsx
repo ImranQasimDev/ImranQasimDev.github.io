@@ -127,7 +127,7 @@ function Hero() {
   const stats = [
     { value: `${projects.length}+`, label: "Games & apps" },
     { value: `${years}+`, label: "Years in Unity" },
-    { value: `${playStoreCount}`, label: "On Google Play" },
+    playStoreCount > 0 ? { value: `${playStoreCount}`, label: "On Google Play" } : null,
     profile.studios ? { value: `${profile.studios}`, label: "Game studios" } : null,
   ].filter(Boolean);
 
