@@ -8,7 +8,7 @@
     "screenshots": [],
     "appIcon": "projects/garden-jelly-merge/icon.svg",
     "summary": "Drop, match and merge colourful jelly pieces to clear the board, with boosters and increasingly tricky puzzles.",
-    "description": "Jelly Merge Game",
+    "description": "Drop colourful jelly pieces, match them and merge them into bigger ones to clear the board. Boosters help on tricky boards, and new puzzles keep the progression relaxing but challenging.",
     "features": [
       "Drop and merge puzzle",
       "Booster system",
@@ -24,7 +24,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: drop-and-merge board logic, boosters and level progression"
   },
   {
     "title": "Boomerang Hero: Hit Master",
@@ -51,7 +52,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: boomerang throw and return physics, targets and level design flow"
   },
   {
     "title": "Color Puzzle Connect: Match 3D",
@@ -62,7 +64,7 @@
     "screenshots": [],
     "appIcon": "projects/color-puzzle-connect/icon.svg",
     "summary": "Connect matching colours and fill every board in a relaxing 3D logic puzzle that grows harder each level.",
-    "description": "Welcome to J Connect, a beautifully crafted puzzle game where every connection creates a satisfying flow of color. If you enjoy relaxing games, mind games, brain puzzle challenges, and calming experiences like Flow Free, I Love Hue, Two Dots, or Color Match, you'll instantly feel at home.",
+    "description": "A relaxing puzzle game where every connection creates a satisfying flow of colour: link matching dots, fill every cell of the board and progress through increasingly tricky 3D levels.",
     "features": [
       "Colourful 3D puzzle boards",
       "Star-based progression",
@@ -78,7 +80,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: path-connect puzzle logic, 3D boards and star progression"
   },
   {
     "title": "Baby Care Business tycoon",
@@ -107,7 +110,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: idle economy, staff and room upgrades, care task loop"
   },
   {
     "title": "Idle Store: Sell the Candy",
@@ -134,7 +138,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: idle production machines, customer queue and upgrades"
   },
   {
     "title": "Crazy Dino very safe park 3D",
@@ -162,7 +167,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: park management loop, dino care tasks and ticket economy"
   },
   {
     "title": "Vegetable Rack Sort",
@@ -188,7 +194,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: sorting puzzle mechanics, rack logic and level flow"
   },
   {
     "title": "My Toy Shop Manager: Store Sim",
@@ -217,7 +224,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: store simulation, shelves, checkout and customer AI"
   },
   {
     "title": "Mountain Snow Adventure 3D",
@@ -244,7 +252,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: ski and snowboard controller, slopes and stunt system"
   },
   {
     "title": "Woman Simulator: Family Life",
@@ -271,7 +280,8 @@
     "published": true,
     "platforms": [
       "Android"
-    ]
+    ],
+    "role": "Unity developer: daily-life task system, home interactions and story flow"
   },
   {
     "title": "Draw tattoo saloon",
@@ -297,6 +307,38 @@
     "videos": [],
     "needsDetail": false,
     "published": true,
+    "platforms": [
+      "Android"
+    ],
+    "role": "Unity developer: tattoo drawing tools, customer orders and salon upgrades"
+  },
+  {
+    "title": "Airtime Academy",
+    "slug": "airtime-academy",
+    "category": "Educational",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/airtime-academy/icon.svg",
+    "summary": "Physics-based educational game about handling large inflatable structures: deflating, flattening, folding and rolling, plus setup, anchoring and inspection procedures.",
+    "description": "Welcome to Airtime Academy, an educational game where learning meets hands-on fun. Discover how air pressure, balance, resistance, symmetry, and motion work through engaging physics-based challenges.",
+    "features": [
+      "Physics-based inflatable handling",
+      "Folding and unfolding mechanics",
+      "Anchoring and stake installation",
+      "Inflation and placard checks",
+      "Inspection and sanitation modules"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Physics"
+    ],
+    "playStore": "https://play.google.com/store/apps/details?id=com.bgs.airtimeacademy",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: physics-based inflatable handling, training modules and quizzes",
     "platforms": [
       "Android"
     ]
@@ -854,8 +896,8 @@
     "coverImage": null,
     "screenshots": [],
     "appIcon": "projects/desert-patrol/icon.svg",
-    "summary": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
-    "description": "Patrol city and desert as a Saudi police officer: chase criminals, stop illegal camel races and rescue civilians.",
+    "summary": "Patrol city and desert as a police officer: chase criminals, stop illegal camel races and rescue civilians.",
+    "description": "Patrol city and desert as a police officer: chase criminals, stop illegal camel races and rescue civilians.",
     "features": [
       "Desert and city missions",
       "Camel race enforcement",
@@ -988,6 +1030,733 @@
     "role": "Unity developer: idle economy, rig upgrades and progression",
     "platforms": [
       "Android"
+    ]
+  },
+  {
+    "title": "Gold Rush AR Hunt",
+    "slug": "gold-rush-ar",
+    "category": "AR",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/gold-rush-ar/icon.svg",
+    "summary": "Location-based AR treasure game: a live 3D map, GPS positioning, AR gold models, an AR dart game and leaderboards backed by an admin panel.",
+    "description": "Location-based AR treasure game for a client app. Players follow a live 3D map with GPS positioning, find gold models placed in AR, play an AR dart mini game and climb leaderboards. Rewards and content are managed from a backend admin panel.",
+    "features": [
+      "Real-time 3D map with GPS positioning",
+      "AR gold model placement",
+      "AR dart mini game",
+      "Leaderboards and rewards",
+      "Backend admin panel"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "AR Foundation",
+      "GPS",
+      "Maps",
+      "Backend APIs"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: GPS map, AR placement, AR dart mini game and backend leaderboards",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Lobby 360 VR Tour",
+    "slug": "lobby-360-vr",
+    "category": "VR",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/lobby-360-vr/icon.svg",
+    "summary": "Immersive 360° VR experience with a virtual lobby, built for VR headsets, WebGL cardboard and mobile web.",
+    "description": "Immersive 360° VR experience with a virtual lobby, built for VR headsets, WebGL cardboard and mobile web.",
+    "features": [
+      "360° VR environments",
+      "Virtual lobby",
+      "VR headset build",
+      "WebGL cardboard and mobile web versions"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "VR",
+      "WebGL"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: 360° scenes, VR lobby navigation and multi-platform builds",
+    "platforms": [
+      "VR",
+      "WebGL"
+    ]
+  },
+  {
+    "title": "Pearl Explorer Adventure",
+    "slug": "pearl-explorer",
+    "category": "Educational",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/pearl-explorer/icon.svg",
+    "summary": "Educational adventure game with character movement, collectible pearls and animal mini games.",
+    "description": "Educational adventure game where a young explorer moves through colourful levels, collects pearls and plays animal-themed mini games. Delivered through multiple client builds.",
+    "features": [
+      "Player movement and speed tuning",
+      "Pearl collection gameplay",
+      "Animal mini games"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: character movement, pearl collection and animal mini games",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Road Safety Runner",
+    "slug": "road-safety-runner",
+    "category": "Educational",
+    "featured": true,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/road-safety-runner/icon.svg",
+    "summary": "Endless runner that teaches road safety rules, with missions, mini games and city, suburban, rural and seaside levels.",
+    "description": "Endless runner that teaches road safety rules, with missions, mini games (find the mistake, picture puzzle, memory, quiz) and city, suburban, rural and seaside levels.",
+    "features": [
+      "Learn traffic rules through gameplay",
+      "Mission-based challenges",
+      "Find-the-mistake, puzzle, memory and quiz mini games",
+      "Global leaderboard"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Maya",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: runner gameplay, traffic-rule missions and learning mini games",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Quiz Sprint Trivia",
+    "slug": "quiz-sprint",
+    "category": "Trivia",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/quiz-sprint/icon.svg",
+    "summary": "Fast trivia quiz with categories, time challenges, multiplayer mode, daily challenges and leaderboards.",
+    "description": "Fast trivia quiz with categories, time challenges, multiplayer mode, daily challenges and leaderboards.",
+    "features": [
+      "Multiple quiz categories",
+      "Time challenge scoring",
+      "Multiplayer mode",
+      "Daily challenges and leaderboards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: quiz engine, timers, multiplayer mode and leaderboards",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Zombie Bubble Blast",
+    "slug": "zombie-bubble-blast",
+    "category": "Puzzle",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/zombie-bubble-blast/icon.svg",
+    "summary": "Zombie-themed bubble shooter: aim, shoot and pop bubbles across hundreds of levels with boosters and offline play.",
+    "description": "Zombie-themed bubble shooter: aim, shoot and pop bubbles across hundreds of levels with boosters and offline play.",
+    "features": [
+      "Aim and shoot mechanics",
+      "Power-ups and boosters",
+      "Hundreds of levels",
+      "Offline play"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: aim-and-shoot bubble physics, boosters and level data",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Word Escape VR",
+    "slug": "word-escape-vr",
+    "category": "VR",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/word-escape-vr/icon.svg",
+    "summary": "VR educational escape game that helps players overcome dyslexia challenges through word puzzles, a math maze and a time machine.",
+    "description": "VR educational escape game that helps players overcome dyslexia challenges through word puzzles, a math maze and a time machine.",
+    "features": [
+      "Immersive VR",
+      "Word puzzles",
+      "Explorable environments",
+      "Dyslexia-focused challenges"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Oculus",
+      "VR"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: VR interactions, word puzzles, math maze and escape-room flow",
+    "platforms": [
+      "VR"
+    ]
+  },
+  {
+    "title": "Feelings Circle Board Game",
+    "slug": "feelings-circle",
+    "category": "Board Game",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/feelings-circle/icon.svg",
+    "summary": "Multiplayer board game that helps seniors explore emotions and connect through conversation, with voice chat and multi-language support.",
+    "description": "Multiplayer board game that helps seniors explore emotions and connect through conversation, with voice chat and multi-language support.",
+    "features": [
+      "8 unique card decks",
+      "Multiplayer with voice chat",
+      "Multi-language support",
+      "Avatar personalisation"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: online board-game turns, card decks, voice chat and localisation",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Island Quest World",
+    "slug": "island-quest-world",
+    "category": "Adventure",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/island-quest-world/icon.svg",
+    "summary": "3D open-world island adventure with a town, city, air city, beach and underwater city, plus quest-triggered mini games across three game modes.",
+    "description": "A 3D exploration game set across connected zones: the main island, a town, a city, a floating air city, a beach and an underwater city. Quests open mini games such as stunning sharks underwater, closing holes, duck hunt, brick breaker, falling-block puzzles, picture puzzles, fruit catching and paddle games on in-world arcade machines.",
+    "features": [
+      "Open-world zones: island, town, city, air city, beach, underwater",
+      "Quest-triggered mini games",
+      "Arcade machine mini games",
+      "Underwater swimming gameplay",
+      "Three game modes"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: open-world zones, quest system, swimming and arcade mini games",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Rune Warrior Legends",
+    "slug": "rune-warrior",
+    "category": "Action RPG",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/rune-warrior/icon.svg",
+    "summary": "Mythic combat simulator: master weapons, upgrade gear with runes, form alliances and explore an ancient world.",
+    "description": "Mythic combat simulator: master weapons, upgrade gear with runes, form alliances and explore an ancient world.",
+    "features": [
+      "Weapon-based combat",
+      "Equipment and rune upgrades",
+      "Alliances",
+      "Ancient lore"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Blender",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: weapon combat, rune upgrade system and alliance features",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "City Paws Run",
+    "slug": "city-paws-run",
+    "category": "Endless Runner",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/city-paws-run/icon.svg",
+    "summary": "Branded endless runner: navigate the city, avoid hazards like water and collect rewards.",
+    "description": "Endless runner made for a footwear brand campaign: dash through the city, avoid hazards like water puddles, grab power-ups and chase a high score.",
+    "features": [
+      "Endless running",
+      "Challenging obstacles",
+      "High score chasing",
+      "Power-ups and unlockables"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: runner controller, city hazards, power-ups and unlockables",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Ocean Cards AR",
+    "slug": "ocean-cards-ar",
+    "category": "AR",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/ocean-cards-ar/icon.svg",
+    "summary": "Scan collectible cards to bring 3D sea animals to life in AR and learn facts about their habitat and behaviour.",
+    "description": "Scan collectible cards to bring 3D sea animals to life in AR and learn facts about their habitat and behaviour.",
+    "features": [
+      "AR card scanning",
+      "Realistic 3D sea animals",
+      "Interactive learning",
+      "Build your own AR ocean"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "AR Foundation",
+      "ARCore",
+      "ARKit"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: AR card scanning, 3D animal display and learning content",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Village Heroes Learning Quest",
+    "slug": "village-heroes",
+    "category": "Educational",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/village-heroes/icon.svg",
+    "summary": "Educational adventure that builds community resilience: communication, teamwork, online safety and decision-making.",
+    "description": "Educational adventure that builds community resilience: communication, teamwork, online safety and decision-making.",
+    "features": [
+      "Decision-based learning",
+      "Interactive exploration",
+      "Online safety lessons",
+      "Progression system"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: decision-based scenarios, exploration and progression",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Little Learners ABC",
+    "slug": "little-learners-abc",
+    "category": "Kids",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/little-learners-abc/icon.svg",
+    "summary": "Early-learning app with letter tracing, colouring, shape matching and vocabulary activities.",
+    "description": "Early-learning app with letter tracing, colouring, shape matching and vocabulary activities.",
+    "features": [
+      "Letter tracing",
+      "Colouring and shapes",
+      "Vocabulary building",
+      "Offline and kid safe"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: letter tracing, colouring and shape-matching activities",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Kitty Pounce",
+    "slug": "kitty-pounce",
+    "category": "Casual",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/kitty-pounce/icon.svg",
+    "summary": "Tablet game designed for cats, with moving prey, multiple modes and weekly challenges.",
+    "description": "Tablet game designed for cats, with moving prey, multiple modes and weekly challenges.",
+    "features": [
+      "Engaging prey gameplay",
+      "Multiple game modes",
+      "Weekly challenges"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: touch-reactive prey movement, game modes and weekly challenges",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Paper Boy Dash",
+    "slug": "paper-boy-dash",
+    "category": "Endless Runner",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/paper-boy-dash/icon.svg",
+    "summary": "Pixel-art endless runner: deliver newspapers through a city, dodge obstacles and unlock characters and vehicles.",
+    "description": "Pixel-art endless runner: deliver newspapers through a city, dodge obstacles and unlock characters and vehicles.",
+    "features": [
+      "Endless runner",
+      "Pixel art visuals",
+      "Unlockables",
+      "City progression"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: pixel-art runner, newspaper delivery and unlock system",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Feather Clash Card Battle",
+    "slug": "feather-clash",
+    "category": "Card Game",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/feather-clash/icon.svg",
+    "summary": "Collectible card battler: build a deck, use skills and combos and win PvP duels.",
+    "description": "Collectible card battler: build a deck of fighter cards, use skills and combos and win PvP duels.",
+    "features": [
+      "Collect unique cards",
+      "PvP battles",
+      "Deck building",
+      "Reward wheel and daily bonus"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: card battle rules, deck building, PvP and reward wheel",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Mole Smash Mania",
+    "slug": "mole-smash-mania",
+    "category": "Arcade",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/mole-smash-mania/icon.svg",
+    "summary": "Whack-a-mole adventure with hammer upgrades, match mechanics and daily challenges.",
+    "description": "Whack-a-mole adventure with hammer upgrades, match mechanics and daily challenges.",
+    "features": [
+      "Hundreds of levels",
+      "Hammer upgrades",
+      "Daily rewards"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Firebase",
+      "Unity Ads"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: tap gameplay, hammer upgrades, Firebase and ads integration",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Lingo Classroom",
+    "slug": "lingo-classroom",
+    "category": "App",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/lingo-classroom/icon.svg",
+    "summary": "Language-learning app for students and teachers with video lessons, homework, assessments and a teacher dashboard.",
+    "description": "Language-learning app for students and teachers with video lessons, homework, assessments and a teacher dashboard.",
+    "features": [
+      "Video lessons",
+      "Homework",
+      "Assessments",
+      "Teacher dashboard"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: lesson player, homework and assessments, teacher dashboard",
+    "platforms": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "title": "Monster Jump Adventure",
+    "slug": "monster-jump-adventure",
+    "category": "Platformer",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/monster-jump-adventure/icon.svg",
+    "summary": "2D platformer: run, jump and swing through forests, underwater worlds and crystal caves, and beat bosses.",
+    "description": "2D platformer: run, jump and swing through forests, underwater worlds and crystal caves, and beat bosses.",
+    "features": [
+      "Explore and survive",
+      "Collect and upgrade",
+      "Unique worlds",
+      "Boss battles"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: 2D platformer controller, worlds and boss battles",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Street Fury Brawler",
+    "slug": "street-fury-brawler",
+    "category": "Action",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/street-fury-brawler/icon.svg",
+    "summary": "Pixel-art street brawler: run, fight and rule the streets.",
+    "description": "Pixel-art street brawler: run, fight and rule the streets.",
+    "features": [
+      "Street fighting",
+      "Pixel art style"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: 2D brawler combat and pixel-art character controller",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Vocab Builder Puzzles",
+    "slug": "vocab-builder",
+    "category": "Word Game",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/vocab-builder/icon.svg",
+    "summary": "Vocabulary-building word game with daily puzzles and themed challenges.",
+    "description": "Vocabulary-building word game with daily puzzles and themed challenges.",
+    "features": [
+      "Daily challenges",
+      "Vocabulary building",
+      "Word puzzles"
+    ],
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: word puzzle logic, daily puzzles and themed challenges",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Shadow Blade Saga",
+    "slug": "shadow-blade-saga",
+    "category": "Action Adventure",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/shadow-blade-saga/icon.svg",
+    "summary": "Side-scrolling action adventure with an engaging story, RPG upgrades and missions.",
+    "description": "Side-scrolling action adventure with an engaging story, RPG upgrades and missions.",
+    "features": [
+      "Epic story",
+      "Action combat",
+      "Upgrade and customise",
+      "Missions"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Photoshop"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: side-scrolling combat, RPG upgrades and mission system",
+    "platforms": [
+      "Android"
+    ]
+  },
+  {
+    "title": "Stock Quest Academy",
+    "slug": "stock-quest-academy",
+    "category": "App",
+    "featured": false,
+    "coverImage": null,
+    "screenshots": [],
+    "appIcon": "projects/stock-quest-academy/icon.svg",
+    "summary": "Gamified investing app with XP levels, daily streaks, certificates, consultations and a global leaderboard.",
+    "description": "Gamified investing app with XP levels, daily streaks, certificates, consultations and a global leaderboard.",
+    "features": [
+      "XP and level progression",
+      "Daily streaks and notifications",
+      "Certificates",
+      "Consultation booking",
+      "Global leaderboard",
+      "Backend API integration"
+    ],
+    "technologies": [
+      "Unity",
+      "C#",
+      "Backend APIs"
+    ],
+    "playStore": "",
+    "videos": [],
+    "needsDetail": false,
+    "published": true,
+    "role": "Unity developer: XP and streak systems, certificates and backend API integration",
+    "platforms": [
+      "Android",
+      "iOS"
     ]
   }
 ]

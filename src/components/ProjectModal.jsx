@@ -268,7 +268,7 @@ function ProjectModal({
 
                   <div>
                     <p className="text-xs uppercase tracking-[0.12em] text-slate-500">
-                      My Role
+                      My work at Brain Game Studio
                     </p>
 
                     <p className="mt-1 text-sm font-medium text-slate-200">
